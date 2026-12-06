@@ -1,635 +1,510 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta
-      name="description"
-      content="P. Hassanul Rikash — AI & Full Stack Developer from Mangaluru, India. Co-Founder at Meridian Labs, building intelligent products, multi-agent AI systems, and scalable web applications."
-    />
-    <meta
-      name="keywords"
-      content="P. Hassanul Rikash, Rikash, AI Developer, Full Stack Developer, Next.js, React, LangGraph, Meridian Labs, Portfolio"
-    />
-    <meta name="robots" content="INDEX,FOLLOW" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Title -->
-    <title>P. Hassanul Rikash — AI &amp; Full Stack Developer</title>
-    <!-- Favicon -->
-    <link rel="icon" href="/images/rikash-profile.webp" type="image/webp" />
-    <!-- Bootstrap -->
-    <link rel="stylesheet" href="/assets/css/bootstrap.min.css" />
-    <!-- Swiper Bundle -->
-    <link rel="stylesheet" href="/assets/css/swiper-bundle.css" />
-    <!-- Magnific Popup -->
-    <link rel="stylesheet" href="/assets/css/magnific-popup.css" />
-    <!-- aos -->
-    <link rel="stylesheet" href="/assets/css/aos.css" />
-    <!-- Main css -->
-    <link rel="stylesheet" href="/assets/css/main.css" />
-  </head>
 
-  <body class="tw-magic-cursor">
-    <!--==================== Preloader Start ====================-->
-    <div class="preloader">
-      <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
-        <path
-          id="preloaderSvg"
-          d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"
-        ></path>
-      </svg>
-      <div class="preloader-heading">
-        <div class="load-text">
-          <span>L</span>
-          <span>o</span>
-          <span>a</span>
-          <span>d</span>
-          <span>i</span>
-          <span>n</span>
-          <span>g</span>
-        </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>P. Hassanul Rikash — AI &amp; Full Stack Developer</title>
+  <meta name="description"
+    content="P. Hassanul Rikash — AI & Full Stack Developer from Mangaluru, Karnataka, India. Co-Founder & Developer at Meridian Labs, building production-ready web applications, multi-agent AI systems, and SaaS platforms." />
+  <meta name="keywords"
+    content="P. Hassanul Rikash, AI Developer, Full Stack Developer, Next.js, React, TypeScript, Python, LangGraph, Supabase, Meridian Labs, Mangaluru" />
+  <meta name="author" content="P. Hassanul Rikash" />
+  <meta name="robots" content="INDEX,FOLLOW" />
+  <meta name="theme-color" content="#111111" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="P. Hassanul Rikash — AI &amp; Full Stack Developer" />
+  <meta property="og:description"
+    content="Building intelligent digital products, scalable web applications, and AI-powered solutions that solve real-world problems." />
+  <meta property="og:image" content="/images/rikash-profile.webp" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="P. Hassanul Rikash — AI &amp; Full Stack Developer" />
+  <meta name="twitter:description" content="AI & Full Stack Developer · Co-Founder at Meridian Labs · B.E. CSE '27" />
+  <meta name="twitter:image" content="/images/rikash-profile.webp" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="/images/rikash-profile.webp" type="image/webp" />
+
+  <!-- Preload LCP Hero Portrait -->
+  <link rel="preload" as="image" href="/images/rikash-profile-nobg.webp" fetchpriority="high" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "P. Hassanul Rikash",
+        "jobTitle": "AI & Full Stack Developer",
+        "url": "https://github.com/RIKASH04",
+        "email": "mailto:rikashrikash04@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Mangaluru",
+          "addressRegion": "Karnataka",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "P.A. College of Engineering, Mangaluru"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Meridian Labs",
+          "url": "https://www.meridianlabss.com/"
+        },
+        "sameAs": [
+          "https://github.com/RIKASH04",
+          "https://www.linkedin.com/in/p-hasanul-rikash-a155b2304/",
+          "https://www.meridianlabss.com/"
+        ]
+      }
+    </script>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="/assets/css/bootstrap.min.css" />
+  <!-- Swiper Bundle -->
+  <link rel="stylesheet" href="/assets/css/swiper-bundle.css" />
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="/assets/css/magnific-popup.css" />
+  <!-- aos -->
+  <link rel="stylesheet" href="/assets/css/aos.css" />
+  <!-- Main css -->
+  <link rel="stylesheet" href="/assets/css/main.css" />
+
+  <!-- Isolated Accessibility & Disclosure Helpers (Zero change to existing UI) -->
+  <style>
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    summary:focus-visible {
+      outline: 2px solid #ff7900;
+      outline-offset: 3px;
+    }
+
+    .project-case-study summary {
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .project-case-study summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .hp-field {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+
+<body class="tw-magic-cursor">
+  <a class="visually-hidden-focusable position-fixed top-0 start-0 bg-black text-white tw-px-4 tw-py-2 tw-z-99"
+    href="#main-content">Skip to main content</a>
+
+  <!--==================== Preloader Start ====================-->
+  <div class="preloader" aria-hidden="true">
+    <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+      <path id="preloaderSvg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
+    </svg>
+    <div class="preloader-heading">
+      <div class="load-text">
+        <span>L</span>
+        <span>o</span>
+        <span>a</span>
+        <span>d</span>
+        <span>i</span>
+        <span>n</span>
+        <span>g</span>
       </div>
     </div>
-    <!--==================== Preloader End ====================-->
+  </div>
+  <!--==================== Preloader End ====================-->
 
-    <!--==================== Overlay Start ====================-->
-    <div class="overlay"></div>
-    <!--==================== Overlay End ====================-->
+  <!--==================== Overlay Start ====================-->
+  <div class="overlay"></div>
+  <!--==================== Overlay End ====================-->
 
-    <!--==================== Sidebar Overlay End ====================-->
-    <div class="side-overlay"></div>
-    <!--==================== Sidebar Overlay End ====================-->
+  <!--==================== Sidebar Overlay End ====================-->
+  <div class="side-overlay"></div>
+  <!--==================== Sidebar Overlay End ====================-->
 
-    <!--==================== Begin Magic Cursor Start ====================-->
-    <div id="magic-cursor">
-      <div id="ball"></div>
-    </div>
-    <!--==================== Begin Magic Cursor End ====================-->
+  <!--==================== Begin Magic Cursor Start ====================-->
+  <div id="magic-cursor" aria-hidden="true">
+    <div id="ball"></div>
+  </div>
+  <!--==================== Begin Magic Cursor End ====================-->
 
-    <!-- Custom Toast Message start -->
-    <div id="toast-container"></div>
-    <!-- Custom Toast Message End -->
+  <!-- Custom Toast Message start -->
+  <div id="toast-container" aria-live="polite"></div>
+  <!-- Custom Toast Message End -->
 
-    <!-- ==================== Scroll to Top End Here ==================== -->
-    <div class="back-to-top-wrapper">
-      <button id="back_to_top" type="button" class="back-to-top-btn">
-        <svg
-          width="12"
-          height="7"
-          viewBox="0 0 12 7"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M11 6L6 1L1 6"
-            stroke="currentColor"
-            stroke-width="1.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          />
-        </svg>
-      </button>
-    </div>
-    <!-- ==================== Scroll to Top End Here ==================== -->
+  <!-- ==================== Scroll to Top End Here ==================== -->
+  <div class="back-to-top-wrapper">
+    <button id="back_to_top" type="button" class="back-to-top-btn" aria-label="Scroll back to top">
+      <svg width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M11 6L6 1L1 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </svg>
+    </button>
+  </div>
+  <!-- ==================== Scroll to Top End Here ==================== -->
 
-    <!-- ==================== Offcanvus Mobile Menu Start Here ==================== -->
-    <div class="tw-offcanvas-2-area p-relative">
-      <div class="tw-offcanvas-2-bg is-left left-box"></div>
-      <div class="tw-offcanvas-2-bg is-right right-box d-none d-md-block"></div>
-      <div class="tw-offcanvas-2-wrapper">
-        <div class="tw-offcanvas-2-left left-box">
-          <div
-            class="tw-offcanvas-2-left-wrap d-flex justify-content-between align-items-center"
-          >
-            <div class="twoffcanvas__logo">
-              <a class="logo-1 text-white fw-bold tw-text-2xl" href="#top"
-                >RIKASH<span class="text-main-600">®</span></a
-              >
-            </div>
-            <div class="tw-offcanvas-2-close d-md-none text-end">
-              <button class="tw-offcanvas-2-close-btn tw-offcanvas-2-close-btn">
-                <span class="text">
-                  <span class="text-white">close</span>
-                </span>
-                <span class="d-inline-block">
-                  <span>
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <rect
-                        width="32.621"
-                        height="1.00918"
-                        transform="matrix(0.704882 0.709325 -0.704882 0.709325 1.0061 0)"
-                        fill="currentcolor"
-                      />
-                      <rect
-                        width="32.621"
-                        height="1.00918"
-                        transform="matrix(0.704882 -0.709325 0.704882 0.709325 0 23.2842)"
-                        fill="currentcolor"
-                      />
-                    </svg>
-                  </span>
-                </span>
-              </button>
-            </div>
+  <!-- ==================== Offcanvus Mobile Menu Start Here ==================== -->
+  <div class="tw-offcanvas-2-area p-relative">
+    <div class="tw-offcanvas-2-bg is-left left-box"></div>
+    <div class="tw-offcanvas-2-bg is-right right-box d-none d-md-block"></div>
+    <div class="tw-offcanvas-2-wrapper">
+      <div class="tw-offcanvas-2-left left-box">
+        <div class="tw-offcanvas-2-left-wrap d-flex justify-content-between align-items-center">
+          <div class="twoffcanvas__logo">
+            <a class="logo-1 text-white fw-bold tw-text-2xl" href="#top">RIKASH<span class="text-main-600">®</span></a>
           </div>
-          <div class="tw-main-menu-mobile menu-hover-active counter-row">
-            <nav></nav>
-          </div>
-        </div>
-        <div
-          class="tw-offcanvas-2-right right-box d-none d-md-block p-relative"
-        >
-          <div class="tw-offcanvas-2-close text-end">
-            <button class="tw-offcanvas-2-close-btn">
+          <div class="tw-offcanvas-2-close d-md-none text-end">
+            <button type="button" class="tw-offcanvas-2-close-btn" aria-label="Close navigation menu">
               <span class="text">
-                <span>close</span>
+                <span class="text-white">close</span>
               </span>
               <span class="d-inline-block">
                 <span>
-                  <svg
-                    width="38"
-                    height="38"
-                    viewBox="0 0 38 38"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M9.80859 9.80762L28.1934 28.1924"
-                      stroke="currentColor"
-                      stroke-width="1.5"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                    <path
-                      d="M9.80859 28.1924L28.1934 9.80761"
-                      stroke="currentColor"
-                      stroke-width="1.5"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true">
+                    <rect width="32.621" height="1.00918"
+                      transform="matrix(0.704882 0.709325 -0.704882 0.709325 1.0061 0)" fill="currentcolor" />
+                    <rect width="32.621" height="1.00918"
+                      transform="matrix(0.704882 -0.709325 0.704882 0.709325 0 23.2842)" fill="currentcolor" />
                   </svg>
                 </span>
               </span>
             </button>
           </div>
-          <div
-            class="tw-offcanvas-2-right-inner d-flex flex-column justify-content-between h-100"
-          >
-            <div class="twoffcanvas__contact-info">
-              <div class="twoffcanvas__contact-title">
-                <h5 class="text-white">Contact me</h5>
-              </div>
-              <ul>
-                <li>
-                  <span class="text-main-two-600 tw-text-xl"
-                    ><i class="ph ph-map-pin-line"></i
-                  ></span>
-                  <a
-                    class="text-white"
-                    href="https://maps.google.com/?q=Mangaluru,India"
-                    target="_blank"
-                    rel="noreferrer"
-                    >Mangaluru, Karnataka, India</a
-                  >
-                </li>
-                <li>
-                  <span class="text-main-two-600 tw-text-xl"
-                    ><i class="ph ph-envelope"></i
-                  ></span>
-                  <a
-                    class="text-white"
-                    href="mailto:rikashrikash04@gmail.com"
-                    >rikashrikash04@gmail.com</a
-                  >
-                </li>
-                <li>
-                  <span class="text-main-two-600 tw-text-xl"
-                    ><i class="ph ph-graduation-cap"></i
-                  ></span>
-                  <a class="text-white" href="#recognition"
-                    >B.E. CSE '27 · CGPA 8.44</a
-                  >
-                </li>
-              </ul>
+        </div>
+        <div class="tw-main-menu-mobile menu-hover-active counter-row">
+          <nav aria-label="Mobile navigation"></nav>
+        </div>
+      </div>
+      <div class="tw-offcanvas-2-right right-box d-none d-md-block p-relative">
+        <div class="tw-offcanvas-2-close text-end">
+          <button type="button" class="tw-offcanvas-2-close-btn" aria-label="Close navigation menu">
+            <span class="text">
+              <span>close</span>
+            </span>
+            <span class="d-inline-block">
+              <span>
+                <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true">
+                  <path d="M9.80859 9.80762L28.1934 28.1924" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M9.80859 28.1924L28.1934 9.80761" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </span>
+          </button>
+        </div>
+        <div class="tw-offcanvas-2-right-inner d-flex flex-column justify-content-between h-100">
+          <div class="twoffcanvas__contact-info">
+            <div class="twoffcanvas__contact-title">
+              <h5 class="text-white">Contact me</h5>
             </div>
-            <div
-              class="footer-social"
-              data-aos="fade-up"
-              data-aos-duration="1000"
-              data-aos-delay="200"
-            >
-              <ul class="tw-gap-2">
-                <li>
-                  <a
-                    href="https://github.com/RIKASH04"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <span
-                      class="active-media d-flex align-items-center tw-gap-1"
-                      >GitHub <i class="ph ph-arrow-bend-up-right"></i
-                    ></span>
-                    <span class="hover-media"
-                      ><i class="ph ph-github-logo"></i
-                    ></span>
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.linkedin.com/in/p-hasanul-rikash-a155b2304/"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <span
-                      class="active-media d-flex align-items-center tw-gap-1"
-                      >LinkedIn <i class="ph ph-arrow-bend-up-right"></i
-                    ></span>
-                    <span class="hover-media"
-                      ><i class="ph ph-linkedin-logo"></i
-                    ></span>
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.meridianlabss.com/"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <span
-                      class="active-media d-flex align-items-center tw-gap-1"
-                      >Meridian Labs <i class="ph ph-arrow-bend-up-right"></i
-                    ></span>
-                    <span class="hover-media"
-                      ><i class="ph ph-globe"></i
-                    ></span>
-                  </a>
-                </li>
-              </ul>
-            </div>
+            <ul>
+              <li>
+                <span class="text-main-two-600 tw-text-xl"><i class="ph ph-map-pin-line" aria-hidden="true"></i></span>
+                <a class="text-white" href="https://maps.google.com/?q=Mangaluru,Karnataka,India" target="_blank"
+                  rel="noopener noreferrer">Mangaluru, Karnataka, India</a>
+              </li>
+              <li>
+                <span class="text-main-two-600 tw-text-xl"><i class="ph ph-envelope" aria-hidden="true"></i></span>
+                <a class="text-white" href="mailto:rikashrikash04@gmail.com">rikashrikash04@gmail.com</a>
+              </li>
+              <li>
+                <span class="text-main-two-600 tw-text-xl"><i class="ph ph-graduation-cap"
+                    aria-hidden="true"></i></span>
+                <a class="text-white" href="#education">B.E. CSE '27 · CGPA 8.44</a>
+              </li>
+              <li>
+                <span class="text-main-two-600 tw-text-xl"><i class="ph ph-file-pdf" aria-hidden="true"></i></span>
+                <a class="text-white" href="/resume/P_Hasanul_Rikash_Resume.pdf" target="_blank"
+                  rel="noopener noreferrer">View Resume (PDF)</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-social" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+            <ul class="tw-gap-2">
+              <li>
+                <a href="https://github.com/RIKASH04" target="_blank" rel="noopener noreferrer">
+                  <span class="active-media d-flex align-items-center tw-gap-1">GitHub <i
+                      class="ph ph-arrow-bend-up-right" aria-hidden="true"></i></span>
+                  <span class="hover-media"><i class="ph ph-github-logo" aria-hidden="true"></i></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/p-hasanul-rikash-a155b2304/" target="_blank"
+                  rel="noopener noreferrer">
+                  <span class="active-media d-flex align-items-center tw-gap-1">LinkedIn <i
+                      class="ph ph-arrow-bend-up-right" aria-hidden="true"></i></span>
+                  <span class="hover-media"><i class="ph ph-linkedin-logo" aria-hidden="true"></i></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.meridianlabss.com/" target="_blank" rel="noopener noreferrer">
+                  <span class="active-media d-flex align-items-center tw-gap-1">Meridian Labs <i
+                      class="ph ph-arrow-bend-up-right" aria-hidden="true"></i></span>
+                  <span class="hover-media"><i class="ph ph-globe" aria-hidden="true"></i></span>
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
     </div>
-    <!-- ==================== Offcanvus Mobile Menu End Here ==================== -->
+  </div>
+  <!-- ==================== Offcanvus Mobile Menu End Here ==================== -->
 
-    <!-- ==================== Header Start Here ==================== -->
-    <header
-      class="header header-two header-three tw-transition-all tw-z-99 position-relative"
-    >
-      <div class="container tw-container-1800-px">
-        <nav
-          class="d-flex align-items-center justify-content-between position-relative"
-        >
-          <!-- Logo Start -->
-          <div class="header-three-logo tw-rounded-md">
-            <a
-              href="#top"
-              class="link text-heading fw-bold tw-text-2xl d-inline-block tw-px-4 tw-py-2"
-              style="letter-spacing: -0.04em"
-            >
-              RIKASH<span class="text-main-two-600">®</span>
+  <!-- ==================== Header Start Here ==================== -->
+  <header class="header header-two header-three tw-transition-all tw-z-99 position-relative">
+    <div class="container tw-container-1800-px">
+      <nav aria-label="Primary navigation" class="d-flex align-items-center justify-content-between position-relative">
+        <!-- Logo Start -->
+        <div class="header-three-logo tw-rounded-md">
+          <a href="#top" class="link text-heading fw-bold tw-text-2xl d-inline-block tw-px-4 tw-py-2"
+            style="letter-spacing: -0.04em">
+            RIKASH<span class="text-main-two-600">®</span>
+          </a>
+        </div>
+        <!-- Logo End  -->
+
+        <!-- Social Start  -->
+        <div class="header-three-social d-none d-lg-block">
+          <ul class="d-flex tw-gap-205">
+            <li>
+              <a class="tw-w-13 tw-h-13 lh-1 d-inline-flex justify-content-center align-items-center text-heading tw-text-xl tw-rounded-md"
+                href="https://github.com/RIKASH04" target="_blank" rel="noopener noreferrer"
+                aria-label="GitHub profile"><i class="ph-bold ph-github-logo" aria-hidden="true"></i></a>
+            </li>
+            <li>
+              <a class="tw-w-13 tw-h-13 lh-1 d-inline-flex justify-content-center align-items-center text-heading tw-text-xl tw-rounded-md"
+                href="https://www.linkedin.com/in/p-hasanul-rikash-a155b2304/" target="_blank" rel="noopener noreferrer"
+                aria-label="LinkedIn profile"><i class="ph-bold ph-linkedin-logo" aria-hidden="true"></i></a>
+            </li>
+            <li>
+              <a class="tw-w-13 tw-h-13 lh-1 d-inline-flex justify-content-center align-items-center text-heading tw-text-xl tw-rounded-md"
+                href="mailto:rikashrikash04@gmail.com" aria-label="Email P. Hassanul Rikash"><i
+                  class="ph-bold ph-envelope" aria-hidden="true"></i></a>
+            </li>
+            <li>
+              <a class="tw-w-13 tw-h-13 lh-1 d-inline-flex justify-content-center align-items-center text-heading tw-text-xl tw-rounded-md"
+                href="https://www.meridianlabss.com/" target="_blank" rel="noopener noreferrer"
+                aria-label="Meridian Labs website"><i class="ph-bold ph-globe" aria-hidden="true"></i></a>
+            </li>
+          </ul>
+        </div>
+        <!-- Social End  -->
+
+        <!-- Menu Start  -->
+        <div class="header-menu d-none">
+          <div class="main-menu">
+            <nav class="tw-main-menu-content">
+              <ul>
+                <li><a class="color-active" href="#top">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#work">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#recognition">Achievements</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+        <!-- Menu End  -->
+
+        <!-- Header Right start -->
+        <div class="header-right d-flex align-items-center tw-gap-705">
+          <!-- Menu Button Start  -->
+          <div class="header-three-menu">
+            <button type="button"
+              class="tw-offcanvas-open-btn tw-w-13 tw-h-13 lh-1 d-inline-flex justify-content-center align-items-center tw-transition-3 tw-rounded-md"
+              aria-label="Open navigation menu">
+              <span><img class="tw-transition-3" src="/assets/images/icons/header-three-toggle.svg"
+                  alt="Menu toggle" /></span>
+            </button>
+          </div>
+          <!-- Menu Button End  -->
+
+          <!-- Header Button Start  -->
+          <div class="header-three-button d-none d-md-block">
+            <a class="tw-hover-btn bg-black text-white fw-bold tw-py-4 tw-px-10 d-inline-block hover-text-white text-uppercase tw-rounded-md"
+              href="/resume/P_Hasanul_Rikash_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              view resume
+              <span class="tw-hover-btn-circle-dot bg-main-two-600"></span>
             </a>
           </div>
-          <!-- Logo End  -->
+          <!-- Header Button End  -->
+        </div>
+        <!-- Header Right End  -->
+      </nav>
+    </div>
+  </header>
+  <!-- ==================== Header End Here ==================== -->
 
-          <!-- Social Start  -->
-          <div class="header-three-social d-none d-lg-block">
-            <ul class="d-flex tw-gap-205">
-              <li>
-                <a
-                  class="tw-w-13 tw-h-13 lh-1 d-inline-flex justify-content-center align-items-center text-heading tw-text-xl tw-rounded-md"
-                  href="https://github.com/RIKASH04"
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="GitHub"
-                  ><i class="ph-bold ph-github-logo"></i
-                ></a>
-              </li>
-              <li>
-                <a
-                  class="tw-w-13 tw-h-13 lh-1 d-inline-flex justify-content-center align-items-center text-heading tw-text-xl tw-rounded-md"
-                  href="https://www.linkedin.com/in/p-hasanul-rikash-a155b2304/"
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="LinkedIn"
-                  ><i class="ph-bold ph-linkedin-logo"></i
-                ></a>
-              </li>
-              <li>
-                <a
-                  class="tw-w-13 tw-h-13 lh-1 d-inline-flex justify-content-center align-items-center text-heading tw-text-xl tw-rounded-md"
-                  href="mailto:rikashrikash04@gmail.com"
-                  aria-label="Email"
-                  ><i class="ph-bold ph-envelope"></i
-                ></a>
-              </li>
-              <li>
-                <a
-                  class="tw-w-13 tw-h-13 lh-1 d-inline-flex justify-content-center align-items-center text-heading tw-text-xl tw-rounded-md"
-                  href="https://www.meridianlabss.com/"
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="Meridian Labs"
-                  ><i class="ph-bold ph-globe"></i
-                ></a>
-              </li>
-            </ul>
-          </div>
-          <!-- Social End  -->
-
-          <!-- Menu Start  -->
-          <div class="header-menu d-none">
-            <div class="main-menu">
-              <nav class="tw-main-menu-content">
-                <ul>
-                  <li><a class="color-active" href="#top">Home</a></li>
-                  <li><a href="#about">About</a></li>
-                  <li><a href="#services">Expertise</a></li>
-                  <li><a href="#work">Selected Work</a></li>
-                  <li><a href="#recognition">Recognition</a></li>
-                  <li><a href="#contact">Contact</a></li>
-                </ul>
-              </nav>
-            </div>
-          </div>
-          <!-- Menu End  -->
-
-          <!-- Header Right start -->
-          <div class="header-right d-flex align-items-center tw-gap-705">
-            <!-- Menu Button Start  -->
-            <div class="header-three-menu">
-              <button
-                class="tw-offcanvas-open-btn tw-w-13 tw-h-13 lh-1 d-inline-flex justify-content-center align-items-center tw-transition-3 tw-rounded-md"
-                aria-label="Open menu"
-              >
-                <span
-                  ><img
-                    class="tw-transition-3"
-                    src="/assets/images/icons/header-three-toggle.svg"
-                    alt="toggle"
-                /></span>
-              </button>
-            </div>
-            <!-- Menu Button End  -->
-
-            <!-- Header Button Start  -->
-            <div class="header-three-button d-none d-md-block">
-              <a
-                class="tw-hover-btn bg-black text-white fw-bold tw-py-4 tw-px-10 d-inline-block hover-text-white text-uppercase tw-rounded-md"
-                href="#contact"
-              >
-                let's talk
-                <span class="tw-hover-btn-circle-dot bg-main-two-600"></span>
-              </a>
-            </div>
-            <!-- Header Button End  -->
-          </div>
-          <!-- Header Right End  -->
-        </nav>
-      </div>
-    </header>
-    <!-- ==================== Header End Here ==================== -->
-
-    <div id="smooth-wrapper">
-      <div id="smooth-content">
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <main id="main-content">
+        <!-- ==================== Hero Section ==================== -->
         <section id="top" class="banner-three-area">
           <div class="container tw-container-1800-px">
             <div class="row">
               <div class="col-xl-12">
                 <div class="banner-three-wrapper position-relative z-1">
-                  <div
-                    class="banner-three-man position-absolute start-50 translate-middle-x"
-                    style="z-index: 2; pointer-events: none"
-                  >
-                    <img
-                      src="/images/rikash-profile-nobg.png"
-                      alt="P. Hassanul Rikash"
-                      style="
-                        max-height: 760px;
-                        width: auto;
-                        height: auto;
-                        filter: grayscale(1) contrast(1.08);
-                      "
-                    />
+                  <div class="banner-three-man position-absolute start-50 translate-middle-x"
+                    style="z-index: 2; pointer-events: none">
+                    <img src="/images/rikash-profile-nobg.webp" alt="P. Hassanul Rikash, AI and Full Stack Developer"
+                      width="888" height="931" fetchpriority="high" decoding="async" style="
+                          max-height: 760px;
+                          width: auto;
+                          height: auto;
+                          filter: grayscale(1) contrast(1.08);
+                        " />
                   </div>
-                  <h1
-                    class="banner-three-title text-black tw-mb-30"
-                    style="
-                      font-size: clamp(58px, 16vw, 397px);
-                      white-space: nowrap;
-                      text-align: center;
-                      position: relative;
-                      z-index: 1;
-                    "
-                  >
+                  <h1 class="banner-three-title text-black tw-mb-30" style="
+                        font-size: clamp(64px, 19.2vw, 397px);
+                        white-space: nowrap;
+                        text-align: center;
+                        position: relative;
+                        z-index: 1;
+                      ">
                     developer
                   </h1>
-                  <div
-                    class="banner-three-wrap d-flex justify-content-between align-items-end position-relative z-1"
-                  >
-                    <div
-                      class="banner-three-left tw-rounded-lg"
-                      data-aos="fade-up"
-                      data-aos-duration="1000"
-                      data-aos-delay="200"
-                    >
+                  <div class="banner-three-wrap d-flex justify-content-between align-items-end position-relative z-1">
+                    <div class="banner-three-left tw-rounded-lg" data-aos="fade-up" data-aos-duration="1000"
+                      data-aos-delay="200">
                       <h2 class="banner-three-left-title tw-text-3xl tw-mb-6">
                         Hello! I'm P. Hassanul <br />
-                        Rikash. An AI &amp; full-stack developer from
-                        Mangaluru, India.
+                        Rikash. AI &amp; Full Stack Developer from Mangaluru,
+                        India.
                       </h2>
                       <div class="banner-three-list">
                         <ul>
-                          <li
-                            class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4"
-                          >
-                            <span
-                              ><img
-                                src="/assets/images/icons/banner-three-pluse.svg"
-                                alt="plus"
-                            /></span>
+                          <li class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4">
+                            <span><img src="/assets/images/icons/banner-three-pluse.svg" alt=""
+                                aria-hidden="true" /></span>
                             Full-Stack Web Apps
                           </li>
-                          <li
-                            class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4"
-                          >
-                            <span
-                              ><img
-                                src="/assets/images/icons/banner-three-pluse.svg"
-                                alt="plus"
-                            /></span>
+                          <li class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4">
+                            <span><img src="/assets/images/icons/banner-three-pluse.svg" alt=""
+                                aria-hidden="true" /></span>
                             Multi-Agent AI &amp; RAG
                           </li>
-                          <li
-                            class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4"
-                          >
-                            <span
-                              ><img
-                                src="/assets/images/icons/banner-three-pluse.svg"
-                                alt="plus"
-                            /></span>
-                            Next.js &amp; React.js
+                          <li class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4">
+                            <span><img src="/assets/images/icons/banner-three-pluse.svg" alt=""
+                                aria-hidden="true" /></span>
+                            Next.js &amp; TypeScript
                           </li>
-                          <li
-                            class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4"
-                          >
-                            <span
-                              ><img
-                                src="/assets/images/icons/banner-three-pluse.svg"
-                                alt="plus"
-                            /></span>
-                            Supabase &amp; Edge APIs
+                          <li class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4">
+                            <span><img src="/assets/images/icons/banner-three-pluse.svg" alt=""
+                                aria-hidden="true" /></span>
+                            Supabase &amp; PostgreSQL
                           </li>
-                          <li
-                            class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4"
-                          >
-                            <span
-                              ><img
-                                src="/assets/images/icons/banner-three-pluse.svg"
-                                alt="plus"
-                            /></span>
-                            Product Engineering
+                          <li class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4">
+                            <span><img src="/assets/images/icons/banner-three-pluse.svg" alt=""
+                                aria-hidden="true" /></span>
+                            SaaS &amp; Payment Systems
                           </li>
                         </ul>
                       </div>
                     </div>
-                    <div
-                      class="banner-three-center text-center"
-                      data-aos="fade-up"
-                      data-aos-duration="1000"
-                      data-aos-delay="200"
-                    >
+                    <div class="banner-three-center text-center" data-aos="fade-up" data-aos-duration="1000"
+                      data-aos-delay="200">
                       <h3 class="banner-three-center-title tw-text-120">
-                        Building intelligent products and meaningful digital
-                        experiences.
+                        Intelligent products, scalable web apps and AI
+                        solutions.
                       </h3>
-                      <div class="banner-three-button">
-                        <a
-                          class="tw-hover-btn bg-black text-white fw-bold tw-py-4 tw-px-10 d-inline-block hover-text-white text-uppercase tw-rounded-lg"
-                          href="#work"
-                        >
-                          view projects
-                          <span
-                            class="tw-hover-btn-circle-dot bg-main-two-600"
-                          ></span>
+                      <div class="banner-three-button d-flex flex-wrap justify-content-center tw-gap-4">
+                        <a class="tw-hover-btn bg-black text-white fw-bold tw-py-4 tw-px-10 d-inline-block hover-text-white text-uppercase tw-rounded-lg"
+                          href="#work">
+                          View My Work
+                          <span class="tw-hover-btn-circle-dot bg-main-two-600"></span>
+                        </a>
+                        <a class="tw-hover-btn bg-black text-white fw-bold tw-py-4 tw-px-10 d-inline-block hover-text-white text-uppercase tw-rounded-lg"
+                          href="/resume/P_Hasanul_Rikash_Resume.pdf" download="P_Hasanul_Rikash_Resume.pdf">
+                          Download Resume
+                          <span class="tw-hover-btn-circle-dot bg-main-two-600"></span>
                         </a>
                       </div>
                     </div>
-                    <div
-                      class="banner-three-right tw-rounded-lg"
-                      data-aos="fade-up"
-                      data-aos-duration="1000"
-                      data-aos-delay="300"
-                    >
-                      <div
-                        class="banner-three-counter-item tw-rounded-md tw-mb-4 position-relative"
-                      >
+                    <div class="banner-three-right tw-rounded-lg" data-aos="fade-up" data-aos-duration="1000"
+                      data-aos-delay="300">
+                      <div class="banner-three-counter-item tw-rounded-md tw-mb-4 position-relative">
                         <h4
-                          class="banner-three-counter-title tw-text-101 fw-semibold font-heading text-heading tw-mb-2 lh-1"
-                        >
-                          <span
-                            class="purecounter font-heading"
-                            data-purecounter-duration="2"
-                            data-purecounter-end="500"
-                          ></span
-                          >+
+                          class="banner-three-counter-title tw-text-101 fw-semibold font-heading text-heading tw-mb-2 lh-1">
+                          <span class="purecounter font-heading" data-purecounter-duration="2"
+                            data-purecounter-end="500"></span>+
                         </h4>
-                        <p
-                          class="banner-three-counter-paragraph tw-text-lg fw-medium text-heading"
-                        >
+                        <p class="banner-three-counter-paragraph tw-text-lg fw-medium text-heading">
                           Monthly Active Users (NeighbourFriendly)
                         </p>
                       </div>
-                      <div
-                        class="banner-three-counter-item tw-rounded-md tw-mb-4 ms-auto bg-black"
-                      >
+                      <div class="banner-three-counter-item tw-rounded-md tw-mb-4 ms-auto bg-black">
                         <h4
-                          class="banner-three-counter-title tw-text-101 fw-semibold font-heading text-white tw-mb-2 lh-1"
-                        >
-                          <span
-                            class="purecounter font-heading"
-                            data-purecounter-duration="2"
-                            data-purecounter-end="8"
-                          ></span
-                          >+
+                          class="banner-three-counter-title tw-text-101 fw-semibold font-heading text-white tw-mb-2 lh-1">
+                          <span class="purecounter font-heading" data-purecounter-duration="2"
+                            data-purecounter-end="6"></span>+
                         </h4>
-                        <p
-                          class="banner-three-counter-paragraph tw-text-lg fw-medium text-white"
-                        >
-                          Production &amp; AI Products Built
+                        <p class="banner-three-counter-paragraph tw-text-lg fw-medium text-white">
+                          Major AI &amp; Full-Stack Products
                         </p>
                       </div>
-                      <div
-                        class="banner-three-counter-item tw-rounded-md tw-mb-4"
-                      >
+                      <div class="banner-three-counter-item tw-rounded-md tw-mb-4">
                         <div class="d-flex align-items-center tw-mb-2">
                           <div
-                            class="tw-w-9 tw-h-9 rounded-circle overflow-hidden tw-duration-300 hover-scale-2 tw-hover-z-9 position-relative z-1 border border-2 border-white"
-                          >
-                            <img
-                              src="/assets/images/thumbs/team-img1.png"
-                              alt="Community"
-                              class="w-100 h-100 object-fit-cover"
-                            />
+                            class="tw-w-9 tw-h-9 rounded-circle overflow-hidden tw-duration-300 hover-scale-2 tw-hover-z-9 position-relative z-1 border border-2 border-white">
+                            <img src="/assets/images/thumbs/team-img1.png" alt="Farmer community user"
+                              class="w-100 h-100 object-fit-cover" />
                           </div>
                           <div
-                            class="tw-w-9 tw-h-9 rounded-circle overflow-hidden tw-duration-300 hover-scale-2 tw-hover-z-9 position-relative z-2 tw--ms-16-px z-1 border border-2 border-white"
-                          >
-                            <img
-                              src="/assets/images/thumbs/team-img2.png"
-                              alt="Community"
-                              class="w-100 h-100 object-fit-cover"
-                            />
+                            class="tw-w-9 tw-h-9 rounded-circle overflow-hidden tw-duration-300 hover-scale-2 tw-hover-z-9 position-relative z-2 tw--ms-16-px z-1 border border-2 border-white">
+                            <img src="/assets/images/thumbs/team-img2.png" alt="Farmer community user"
+                              class="w-100 h-100 object-fit-cover" />
                           </div>
                           <div
-                            class="tw-w-9 tw-h-9 rounded-circle overflow-hidden tw-duration-300 hover-scale-2 tw-hover-z-9 position-relative z-3 tw--ms-16-px z-1 border border-2 border-white"
-                          >
-                            <img
-                              src="/assets/images/thumbs/team-img3.png"
-                              alt="Community"
-                              class="w-100 h-100 object-fit-cover"
-                            />
+                            class="tw-w-9 tw-h-9 rounded-circle overflow-hidden tw-duration-300 hover-scale-2 tw-hover-z-9 position-relative z-3 tw--ms-16-px z-1 border border-2 border-white">
+                            <img src="/assets/images/thumbs/team-img3.png" alt="Farmer community user"
+                              class="w-100 h-100 object-fit-cover" />
                           </div>
                           <div
-                            class="tw-w-9 tw-h-9 rounded-circle overflow-hidden tw-duration-300 hover-scale-2 tw-hover-z-9 position-relative z-3 tw--ms-16-px z-1 border border-2 border-white"
-                          >
-                            <img
-                              src="/assets/images/thumbs/team-img4.png"
-                              alt="Community"
-                              class="w-100 h-100 object-fit-cover"
-                            />
+                            class="tw-w-9 tw-h-9 rounded-circle overflow-hidden tw-duration-300 hover-scale-2 tw-hover-z-9 position-relative z-3 tw--ms-16-px z-1 border border-2 border-white">
+                            <img src="/assets/images/thumbs/team-img4.png" alt="Farmer community user"
+                              class="w-100 h-100 object-fit-cover" />
                           </div>
                         </div>
                         <h4
-                          class="banner-three-counter-title tw-text-101 fw-semibold font-heading text-heading tw-mb-2 lh-1"
-                        >
-                          <span
-                            class="purecounter font-heading"
-                            data-purecounter-duration="3"
-                            data-purecounter-end="1500"
-                          ></span
-                          >+
+                          class="banner-three-counter-title tw-text-101 fw-semibold font-heading text-heading tw-mb-2 lh-1">
+                          <span class="purecounter font-heading" data-purecounter-duration="3"
+                            data-purecounter-end="1500"></span>+
                         </h4>
-                        <p
-                          class="banner-three-counter-paragraph tw-text-lg fw-medium text-heading"
-                        >
-                          Farmers Reached (KrishiMitra)
+                        <p class="banner-three-counter-paragraph tw-text-lg fw-medium text-heading">
+                          Farmers Tested (KrishiMitra)
                         </p>
                       </div>
                     </div>
-                    <div
-                      class="banner-three-line-shape position-absolute start-50 translate-middle-x z-n1"
-                    >
-                      <img
-                        src="/assets/images/shapes/banner-three-shape.png"
-                        alt="shape"
-                      />
+                    <div class="banner-three-line-shape position-absolute start-50 translate-middle-x z-n1">
+                      <img src="/assets/images/shapes/banner-three-shape.png" alt="" aria-hidden="true" />
                       <div class="banner-three-carcel-shape">
                         <div><span></span></div>
                       </div>
@@ -641,15 +516,14 @@
           </div>
         </section>
 
+        <!-- ==================== About Section ==================== -->
         <section id="about" class="about-three-area py-120 position-relative z-1">
           <div class="container tw-container-1800-px">
             <div class="about-three-top position-relative z-1">
               <div class="row justify-content-center tw-mb-21">
                 <div class="col-xl-9">
                   <div class="text-center">
-                    <h2
-                      class="about-three-title text-heading tw-text-15 tw-itm-title tw-itm-anim"
-                    >
+                    <h2 class="about-three-title text-heading tw-text-15 tw-itm-title tw-itm-anim">
                       I am dedicated to turning real-world problems into
                       intelligent, scalable digital products. My work speaks
                       louder than words—explore the results.
@@ -659,67 +533,47 @@
               </div>
               <div class="row">
                 <div class="col-xl-6">
-                  <div
-                    class="about-three-thumb w-100 tw-clip-anim tw-rounded-lg"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="200"
-                  >
-                    <img
-                      class="tw-anim-img w-100 tw-rounded-lg"
-                      data-animate="true"
-                      src="/images/rikash-profile.webp"
-                      alt="P. Hassanul Rikash"
-                      style="object-fit: cover; object-position: top"
-                    />
+                  <div class="about-three-thumb w-100 tw-clip-anim tw-rounded-lg" data-aos="fade-up"
+                    data-aos-duration="1000" data-aos-delay="200">
+                    <img class="tw-anim-img w-100 tw-rounded-lg" data-animate="true" src="/images/rikash-profile.webp"
+                      alt="P. Hassanul Rikash" loading="lazy" decoding="async"
+                      style="object-fit: cover; object-position: top" />
                   </div>
                 </div>
                 <div class="col-xl-6">
-                  <div
-                    class="about-three-right"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="300"
-                  >
+                  <div class="about-three-right" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
                     <div>
                       <p class="tw-text-xl tw-mb-10">
-                        I’m P. Hassanul Rikash, a Computer Science and
-                        Engineering student (CSE '27) at P.A. College of
-                        Engineering, Mangaluru, AI enthusiast, and full-stack
-                        developer passionate about building technology that
-                        solves real-world problems.
+                        I am a Computer Science and Engineering student (B.E.
+                        2023–2027, CGPA 8.44) at P.A. College of Engineering,
+                        Mangaluru, and an AI &amp; Full Stack Developer who
+                        builds production-ready web applications, AI-powered
+                        systems, SaaS platforms, and digital products.
                       </p>
                       <p class="tw-text-xl tw-mb-10">
-                        From NeighbourFriendly — a live hyperlocal peer-to-peer
-                        rental marketplace — to KisaanVaani and KrishiMitra for
-                        farmers, and Alfred AI’s 11-agent recursive concept
-                        exploration system, I enjoy turning ideas into useful
-                        products.
+                        I have hands-on experience developing live products
+                        such as NeighbourFriendly Rentals (500+ MAU),
+                        multilingual voice-first AI tools like KisaanVaani,
+                        and multi-agent systems like Alfred AI using Next.js,
+                        Python, and Supabase.
                       </p>
                       <p class="tw-text-xl tw-mb-10">
-                        As Co-Founder &amp; Developer at Meridian Labs and a
-                        freelance full-stack engineer, I’ve shipped production
-                        platforms including ClensiFilters with Stripe, Wagyu
-                        Prime UAE e-commerce, and MiladOne multi-tenant SaaS.
+                        As Co-Founder &amp; Developer at Meridian Labs, I work
+                        with clients end-to-end—integrating payment gateways
+                        like Razorpay and Stripe, building real-time
+                        applications, and shipping reliable, data-driven
+                        systems.
                       </p>
                     </div>
                     <div class="about-three-counter d-inline-block">
                       <div class="tw-hover-btn-wrapper d-inline-block">
-                        <a
-                          class="tw-btn-circle tw-hover-btn-item tw-hover-btn tw-w-160-px tw-h-160-px lh-1 d-inline-flex justify-content-center align-items-center rounded-circle position-relative overflow-hidden border border-1 border-neutral-200"
-                          href="#recognition"
-                        >
-                          <span
-                            class="d-flex flex-column justify-content-center"
-                          >
+                        <a class="tw-btn-circle tw-hover-btn-item tw-hover-btn tw-w-160-px tw-h-160-px lh-1 d-inline-flex justify-content-center align-items-center rounded-circle position-relative overflow-hidden border border-1 border-neutral-200"
+                          href="#education">
+                          <span class="d-flex flex-column justify-content-center">
                             <span
-                              class="tw-btn-circle-icon text-heading tw-text-8 tw-transition-3 font-heading fw-medium"
-                              >8.44</span
-                            >
-                            <span
-                              class="text-heading fw-bold text-center tw-transition-3 tw-text-2xl fw-medium"
-                              >B.E. CSE '27 CGPA</span
-                            >
+                              class="tw-btn-circle-icon text-heading tw-text-8 tw-transition-3 font-heading fw-medium">8.44</span>
+                            <span class="text-heading fw-bold text-center tw-transition-3 tw-text-2xl fw-medium">B.E.
+                              CSE '27 CGPA</span>
                           </span>
                           <i class="tw-btn-circle-dot bg-main-two-600"></i>
                         </a>
@@ -728,102 +582,62 @@
                   </div>
                 </div>
               </div>
-              <div
-                class="about-three-wrap-shape d-flex justify-content-between"
-              >
-                <div
-                  class="banner-three-counter-item tw-rounded-md position-relative"
-                  data-aos="fade-up"
-                  data-aos-duration="1000"
-                  data-aos-delay="200"
-                >
-                  <h2
-                    class="banner-three-counter-title tw-text-101 fw-semibold font-heading text-heading tw-mb-2 lh-1"
-                  >
-                    <span
-                      class="purecounter font-heading"
-                      data-purecounter-duration="2"
-                      data-purecounter-end="11"
-                    ></span
-                    >+
+              <div class="about-three-wrap-shape d-flex justify-content-between">
+                <div class="banner-three-counter-item tw-rounded-md position-relative" data-aos="fade-up"
+                  data-aos-duration="1000" data-aos-delay="200">
+                  <h2 class="banner-three-counter-title tw-text-101 fw-semibold font-heading text-heading tw-mb-2 lh-1">
+                    <span class="purecounter font-heading" data-purecounter-duration="2"
+                      data-purecounter-end="11"></span>+
                   </h2>
-                  <p
-                    class="banner-three-counter-paragraph tw-text-lg fw-medium text-heading"
-                  >
+                  <p class="banner-three-counter-paragraph tw-text-lg fw-medium text-heading">
                     Collaborating AI Agents (Alfred AI)
                   </p>
                 </div>
-                <div
-                  class="banner-three-counter-item tw-rounded-md position-relative"
-                  data-aos="fade-up"
-                  data-aos-duration="1000"
-                  data-aos-delay="300"
-                >
-                  <h2
-                    class="banner-three-counter-title tw-text-101 fw-semibold font-heading text-heading tw-mb-2 lh-1"
-                  >
-                    <span
-                      class="purecounter font-heading"
-                      data-purecounter-duration="2"
-                      data-purecounter-end="5"
-                    ></span
-                    >+
+                <div class="banner-three-counter-item tw-rounded-md position-relative" data-aos="fade-up"
+                  data-aos-duration="1000" data-aos-delay="300">
+                  <h2 class="banner-three-counter-title tw-text-101 fw-semibold font-heading text-heading tw-mb-2 lh-1">
+                    <span class="purecounter font-heading" data-purecounter-duration="2"
+                      data-purecounter-end="6"></span>+
                   </h2>
-                  <p
-                    class="banner-three-counter-paragraph tw-text-lg fw-medium text-heading"
-                  >
-                    Hackathon &amp; Project Expo Awards
+                  <p class="banner-three-counter-paragraph tw-text-lg fw-medium text-heading">
+                    Hackathon &amp; Technical Awards
                   </p>
                 </div>
               </div>
             </div>
           </div>
           <div>
-            <img
-              class="about-three-shape position-absolute start-0 w-100"
-              src="/assets/images/shapes/about-three-shape.png"
-              alt="shape"
-            />
+            <img class="about-three-shape position-absolute start-0 w-100"
+              src="/assets/images/shapes/about-three-shape.png" alt="" aria-hidden="true" loading="lazy"
+              decoding="async" />
           </div>
         </section>
 
         <!-- ======================== Marquee section start =========================== -->
         <div id="services" class="marquee tw-pt-17 bg-black">
-          <div
-            class="marquee_left d-flex align-items-center justify-content-between tw-gap-16 overflow-hidden"
-          >
+          <div class="marquee_left d-flex align-items-center justify-content-between tw-gap-16 overflow-hidden">
             <div>
-              <h2
-                class="marquee-two-title marquee-three-title text-uppercase text-white"
-              >
+              <h2 class="marquee-two-title marquee-three-title text-uppercase text-white">
                 Expertise <span class="text-white">-</span>
               </h2>
             </div>
             <div>
-              <h2
-                class="marquee-two-title marquee-three-title text-uppercase text-stroke"
-              >
+              <h2 class="marquee-two-title marquee-three-title text-uppercase text-stroke">
                 Expertise <span class="text-white">-</span>
               </h2>
             </div>
             <div>
-              <h2
-                class="marquee-two-title marquee-three-title text-uppercase text-white"
-              >
+              <h2 class="marquee-two-title marquee-three-title text-uppercase text-white">
                 Expertise <span class="text-white">-</span>
               </h2>
             </div>
             <div>
-              <h2
-                class="marquee-two-title marquee-three-title text-uppercase text-stroke"
-              >
+              <h2 class="marquee-two-title marquee-three-title text-uppercase text-stroke">
                 Expertise <span class="text-white">-</span>
               </h2>
             </div>
             <div>
-              <h2
-                class="marquee-two-title marquee-three-title text-uppercase text-white"
-              >
+              <h2 class="marquee-two-title marquee-three-title text-uppercase text-white">
                 Expertise <span class="text-white">-</span>
               </h2>
             </div>
@@ -831,264 +645,167 @@
         </div>
         <!-- ======================== Marquee section end =========================== -->
 
+        <!-- ==================== Expertise Section ==================== -->
         <section class="service-three-area bg-black pt-120 tw-pb-15">
           <div class="container tw-container-1800-px">
             <div class="row">
               <div class="col-12">
                 <div class="service-three-wrapper">
-                  <div
-                    class="service-three-single"
-                    data-aos="fade-right"
-                    data-aos-duration="2000"
-                    data-aos-delay="200"
-                  >
-                    <div
-                      class="service-three-item d-flex justify-content-between align-items-center"
-                    >
+                  <div class="service-three-single" data-aos="fade-right" data-aos-duration="2000" data-aos-delay="200">
+                    <div class="service-three-item d-flex justify-content-between align-items-center">
                       <div class="service-three-content d-flex tw-gap-14">
                         <div>
                           <span
-                            class="service-three-number text-white tw-text-xl d-inline-flex align-items-center tw-gap-3 lh-1 tw-mt-5 tw-transition-3"
-                            >01
-                            <img
-                              class="tw-transition-3"
-                              src="/assets/images/icons/service-three-arrow.svg"
-                              alt="arrow"
-                          /></span>
+                            class="service-three-number text-white tw-text-xl d-inline-flex align-items-center tw-gap-3 lh-1 tw-mt-5 tw-transition-3">01
+                            <img class="tw-transition-3" src="/assets/images/icons/service-three-arrow.svg" alt=""
+                              aria-hidden="true" /></span>
                         </div>
                         <div>
                           <div>
-                            <h2
-                              class="service-three-title tw-text-15 text-white tw-mb-4"
-                            >
+                            <h2 class="service-three-title tw-text-15 text-white tw-mb-4">
                               <a href="#work">Full-Stack Web Apps</a>
                             </h2>
                           </div>
                           <div class="portfolio-list portfolio-two-list">
                             <ul class="d-flex tw-gap-205 flex-wrap">
                               <li>
-                                <a
-                                  class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
-                                  href="#work"
-                                  >Next.js</a
-                                >
+                                <a class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
+                                  href="#skills">Next.js</a>
                               </li>
                               <li>
-                                <a
-                                  class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
-                                  href="#work"
-                                  >React.js</a
-                                >
+                                <a class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
+                                  href="#skills">React.js</a>
                               </li>
                               <li>
-                                <a
-                                  class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
-                                  href="#work"
-                                  >TypeScript</a
-                                >
+                                <a class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
+                                  href="#skills">TypeScript</a>
                               </li>
                             </ul>
                           </div>
                         </div>
                       </div>
                       <div class="service-three-thumb">
-                        <a href="#work"
-                          ><img
-                            src="/assets/images/thumbs/service-three-thumb1.png"
-                            alt="Full-Stack Web Apps"
-                        /></a>
+                        <a href="#work"><img src="/assets/images/thumbs/service-three-thumb1.png"
+                            alt="Full-Stack Web Apps" loading="lazy" decoding="async" /></a>
                       </div>
                     </div>
                   </div>
-                  <div
-                    class="service-three-single ms-auto"
-                    data-aos="fade-left"
-                    data-aos-duration="2000"
-                    data-aos-delay="300"
-                  >
-                    <div
-                      class="service-three-item d-flex justify-content-between align-items-center"
-                    >
+                  <div class="service-three-single ms-auto" data-aos="fade-left" data-aos-duration="2000"
+                    data-aos-delay="300">
+                    <div class="service-three-item d-flex justify-content-between align-items-center">
                       <div class="service-three-content d-flex tw-gap-14">
                         <div>
                           <span
-                            class="service-three-number text-white tw-text-xl d-inline-flex align-items-center tw-gap-3 lh-1 tw-mt-5 tw-transition-3"
-                            >02
-                            <img
-                              class="tw-transition-3"
-                              src="/assets/images/icons/service-three-arrow.svg"
-                              alt="arrow"
-                          /></span>
+                            class="service-three-number text-white tw-text-xl d-inline-flex align-items-center tw-gap-3 lh-1 tw-mt-5 tw-transition-3">02
+                            <img class="tw-transition-3" src="/assets/images/icons/service-three-arrow.svg" alt=""
+                              aria-hidden="true" /></span>
                         </div>
                         <div>
                           <div>
-                            <h2
-                              class="service-three-title tw-text-15 text-white tw-mb-4"
-                            >
+                            <h2 class="service-three-title tw-text-15 text-white tw-mb-4">
                               <a href="#work">AI &amp; Multi-Agent Systems</a>
                             </h2>
                           </div>
                           <div class="portfolio-list portfolio-two-list">
                             <ul class="d-flex tw-gap-205 flex-wrap">
                               <li>
-                                <a
-                                  class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
-                                  href="#work"
-                                  >LangGraph</a
-                                >
+                                <a class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
+                                  href="#skills">LangGraph</a>
                               </li>
                               <li>
-                                <a
-                                  class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
-                                  href="#work"
-                                  >LangChain RAG</a
-                                >
+                                <a class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
+                                  href="#skills">LangChain RAG</a>
                               </li>
                               <li>
-                                <a
-                                  class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
-                                  href="#work"
-                                  >MCP &amp; NLP</a
-                                >
+                                <a class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
+                                  href="#skills">MCP &amp; NLP</a>
                               </li>
                             </ul>
                           </div>
                         </div>
                       </div>
                       <div class="service-three-thumb">
-                        <a href="#work"
-                          ><img
-                            src="/assets/images/thumbs/service-three-thumb2.png"
-                            alt="AI and Multi-Agent Systems"
-                        /></a>
+                        <a href="#work"><img src="/assets/images/thumbs/service-three-thumb2.png"
+                            alt="AI and Multi-Agent Systems" loading="lazy" decoding="async" /></a>
                       </div>
                     </div>
                   </div>
-                  <div
-                    class="service-three-single"
-                    data-aos="fade-right"
-                    data-aos-duration="2000"
-                    data-aos-delay="400"
-                  >
-                    <div
-                      class="service-three-item d-flex justify-content-between align-items-center"
-                    >
+                  <div class="service-three-single" data-aos="fade-right" data-aos-duration="2000" data-aos-delay="400">
+                    <div class="service-three-item d-flex justify-content-between align-items-center">
                       <div class="service-three-content d-flex tw-gap-14">
                         <div>
                           <span
-                            class="service-three-number text-white tw-text-xl d-inline-flex align-items-center tw-gap-3 lh-1 tw-mt-5 tw-transition-3"
-                            >03
-                            <img
-                              class="tw-transition-3"
-                              src="/assets/images/icons/service-three-arrow.svg"
-                              alt="arrow"
-                          /></span>
+                            class="service-three-number text-white tw-text-xl d-inline-flex align-items-center tw-gap-3 lh-1 tw-mt-5 tw-transition-3">03
+                            <img class="tw-transition-3" src="/assets/images/icons/service-three-arrow.svg" alt=""
+                              aria-hidden="true" /></span>
                         </div>
                         <div>
                           <div>
-                            <h2
-                              class="service-three-title tw-text-15 text-white tw-mb-4"
-                            >
+                            <h2 class="service-three-title tw-text-15 text-white tw-mb-4">
                               <a href="#work">Backend &amp; Cloud APIs</a>
                             </h2>
                           </div>
                           <div class="portfolio-list portfolio-two-list">
                             <ul class="d-flex tw-gap-205 flex-wrap">
                               <li>
-                                <a
-                                  class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
-                                  href="#work"
-                                  >Node.js</a
-                                >
+                                <a class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
+                                  href="#skills">Node.js</a>
                               </li>
                               <li>
-                                <a
-                                  class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
-                                  href="#work"
-                                  >Supabase Edge</a
-                                >
+                                <a class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
+                                  href="#skills">Supabase Edge</a>
                               </li>
                               <li>
-                                <a
-                                  class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
-                                  href="#work"
-                                  >PostgreSQL</a
-                                >
+                                <a class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
+                                  href="#skills">PostgreSQL</a>
                               </li>
                             </ul>
                           </div>
                         </div>
                       </div>
                       <div class="service-three-thumb">
-                        <a href="#work"
-                          ><img
-                            src="/assets/images/thumbs/service-three-thumb3.png"
-                            alt="Backend and Cloud APIs"
-                        /></a>
+                        <a href="#work"><img src="/assets/images/thumbs/service-three-thumb3.png"
+                            alt="Backend and Cloud APIs" loading="lazy" decoding="async" /></a>
                       </div>
                     </div>
                   </div>
-                  <div
-                    class="service-three-single ms-auto"
-                    data-aos="fade-left"
-                    data-aos-duration="2000"
-                    data-aos-delay="500"
-                  >
-                    <div
-                      class="service-three-item d-flex justify-content-between align-items-center"
-                    >
+                  <div class="service-three-single ms-auto" data-aos="fade-left" data-aos-duration="2000"
+                    data-aos-delay="500">
+                    <div class="service-three-item d-flex justify-content-between align-items-center">
                       <div class="service-three-content d-flex tw-gap-14">
                         <div>
                           <span
-                            class="service-three-number text-white tw-text-xl d-inline-flex align-items-center tw-gap-3 lh-1 tw-mt-5 tw-transition-3"
-                            >04
-                            <img
-                              class="tw-transition-3"
-                              src="/assets/images/icons/service-three-arrow.svg"
-                              alt="arrow"
-                          /></span>
+                            class="service-three-number text-white tw-text-xl d-inline-flex align-items-center tw-gap-3 lh-1 tw-mt-5 tw-transition-3">04
+                            <img class="tw-transition-3" src="/assets/images/icons/service-three-arrow.svg" alt=""
+                              aria-hidden="true" /></span>
                         </div>
                         <div>
                           <div>
-                            <h2
-                              class="service-three-title tw-text-15 text-white tw-mb-4"
-                            >
+                            <h2 class="service-three-title tw-text-15 text-white tw-mb-4">
                               <a href="#work">Mobile &amp; Product UI</a>
                             </h2>
                           </div>
                           <div class="portfolio-list portfolio-two-list">
                             <ul class="d-flex tw-gap-205 flex-wrap">
                               <li>
-                                <a
-                                  class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
-                                  href="#work"
-                                  >React Native</a
-                                >
+                                <a class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
+                                  href="#skills">React Native</a>
                               </li>
                               <li>
-                                <a
-                                  class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
-                                  href="#work"
-                                  >Tailwind CSS</a
-                                >
+                                <a class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
+                                  href="#skills">Tailwind CSS</a>
                               </li>
                               <li>
-                                <a
-                                  class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
-                                  href="#work"
-                                  >Figma</a
-                                >
+                                <a class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-heading tw-transition-3"
+                                  href="#skills">Figma</a>
                               </li>
                             </ul>
                           </div>
                         </div>
                       </div>
                       <div class="service-three-thumb">
-                        <a href="#work"
-                          ><img
-                            src="/assets/images/thumbs/service-three-thumb4.png"
-                            alt="Mobile and Product UI"
-                        /></a>
+                        <a href="#work"><img src="/assets/images/thumbs/service-three-thumb4.png"
+                            alt="Mobile and Product UI" loading="lazy" decoding="async" /></a>
                       </div>
                     </div>
                   </div>
@@ -1098,10 +815,208 @@
           </div>
         </section>
 
-        <section
-          id="work"
-          class="portfolio-three-area py-120 position-relative z-1"
-        >
+        <!-- ==================== Technical Skills Section ==================== -->
+        <section id="skills"
+          class="service-three-area bg-black pt-120 tw-pb-15 border-top border-secondary border-opacity-25">
+          <div class="container tw-container-1800-px">
+            <div class="row tw-mb-15">
+              <div class="col-xl-12">
+                <div class="d-flex justify-content-between align-items-end flex-wrap tw-gap-6">
+                  <div>
+                    <span class="text-main-600 fw-bold text-uppercase tw-text-sm d-inline-block tw-mb-3">Technical
+                      Toolkit</span>
+                    <h2 class="tw-text-15 text-white tw-char-animation">
+                      Technical Skills
+                    </h2>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row g-4">
+              <!-- Category 1: Programming Languages -->
+              <div class="col-xl-4 col-lg-6">
+                <div class="tw-p-705 tw-rounded-lg border border-secondary border-opacity-25 h-100" data-aos="fade-up"
+                  data-aos-duration="1000" data-aos-delay="100">
+                  <div class="d-flex align-items-center tw-gap-3 tw-mb-6">
+                    <span class="text-main-600 tw-text-2xl"><i class="ph-bold ph-code" aria-hidden="true"></i></span>
+                    <h3 class="tw-text-2xl text-white fw-medium mb-0">
+                      Programming Languages
+                    </h3>
+                  </div>
+                  <div class="portfolio-list portfolio-two-list">
+                    <ul class="d-flex tw-gap-205 flex-wrap">
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Python</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">JavaScript</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">TypeScript</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Java</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">C++</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">C</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Category 2: Frontend Development -->
+              <div class="col-xl-4 col-lg-6">
+                <div class="tw-p-705 tw-rounded-lg border border-secondary border-opacity-25 h-100" data-aos="fade-up"
+                  data-aos-duration="1000" data-aos-delay="200">
+                  <div class="d-flex align-items-center tw-gap-3 tw-mb-6">
+                    <span class="text-main-600 tw-text-2xl"><i class="ph-bold ph-layout" aria-hidden="true"></i></span>
+                    <h3 class="tw-text-2xl text-white fw-medium mb-0">
+                      Frontend Development
+                    </h3>
+                  </div>
+                  <div class="portfolio-list portfolio-two-list">
+                    <ul class="d-flex tw-gap-205 flex-wrap">
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">React.js</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Next.js</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">HTML5</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Tailwind CSS</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">React Native</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Expo</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Category 3: Backend & Databases -->
+              <div class="col-xl-4 col-lg-6">
+                <div class="tw-p-705 tw-rounded-lg border border-secondary border-opacity-25 h-100" data-aos="fade-up"
+                  data-aos-duration="1000" data-aos-delay="300">
+                  <div class="d-flex align-items-center tw-gap-3 tw-mb-6">
+                    <span class="text-main-600 tw-text-2xl"><i class="ph-bold ph-database"
+                        aria-hidden="true"></i></span>
+                    <h3 class="tw-text-2xl text-white fw-medium mb-0">
+                      Backend &amp; Databases
+                    </h3>
+                  </div>
+                  <div class="portfolio-list portfolio-two-list">
+                    <ul class="d-flex tw-gap-205 flex-wrap">
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Node.js</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">REST APIs</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Supabase</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Supabase Edge
+                          Functions</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">PostgreSQL</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">MySQL</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Category 4: AI & Machine Learning -->
+              <div class="col-xl-6 col-lg-6">
+                <div class="tw-p-705 tw-rounded-lg border border-secondary border-opacity-25 h-100" data-aos="fade-up"
+                  data-aos-duration="1000" data-aos-delay="200">
+                  <div class="d-flex align-items-center tw-gap-3 tw-mb-6">
+                    <span class="text-main-600 tw-text-2xl"><i class="ph-bold ph-brain" aria-hidden="true"></i></span>
+                    <h3 class="tw-text-2xl text-white fw-medium mb-0">
+                      AI &amp; Machine Learning
+                    </h3>
+                  </div>
+                  <div class="portfolio-list portfolio-two-list">
+                    <ul class="d-flex tw-gap-205 flex-wrap">
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">LLM
+                          Integration</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Multi-Agent
+                          Systems</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">LangChain</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">RAG</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">NLP</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">MCP</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Category 5: Tools & DevOps -->
+              <div class="col-xl-6 col-lg-12">
+                <div class="tw-p-705 tw-rounded-lg border border-secondary border-opacity-25 h-100" data-aos="fade-up"
+                  data-aos-duration="1000" data-aos-delay="300">
+                  <div class="d-flex align-items-center tw-gap-3 tw-mb-6">
+                    <span class="text-main-600 tw-text-2xl"><i class="ph-bold ph-wrench" aria-hidden="true"></i></span>
+                    <h3 class="tw-text-2xl text-white fw-medium mb-0">
+                      Tools &amp; DevOps
+                    </h3>
+                  </div>
+                  <div class="portfolio-list portfolio-two-list">
+                    <ul class="d-flex tw-gap-205 flex-wrap">
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Git</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">GitHub</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Vercel</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">CI/CD</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Figma</span>
+                      </li>
+                      <li>
+                        <span class="text-uppercase text-white tw-text-sm fw-medium d-inline-block">Flow</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== Projects & Client Work Section ==================== -->
+        <section id="work" class="portfolio-three-area py-120 position-relative z-1">
           <div class="portfolio-three-shape position-absolute top-0 z-n1">
             <h3 class="portfolio-three-shape-title">works</h3>
           </div>
@@ -1109,288 +1024,364 @@
             <div class="row">
               <div class="col-xl-12">
                 <div
-                  class="portfolio-three-wrapper d-flex justify-content-between flex-wrap align-items-start position-relative z-1"
-                >
-                  <div
-                    class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper"
-                  >
-                    <div
-                      class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2"
-                    >
+                  class="portfolio-three-wrapper d-flex justify-content-between flex-wrap align-items-start position-relative z-1">
+                  <!-- Project 1: NeighbourFriendly Rentals -->
+                  <article class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper">
+                    <div class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2">
                       <div class="tw-mb-6">
                         <div>
                           <h2 class="tw-text-605 fw-medium tw-mb-4">
-                            <a
-                              class="hover-text-main-two-600"
-                              href="https://neighbourfriendly.in/"
-                              target="_blank"
-                              rel="noreferrer"
-                              >NeighbourFriendly</a
-                            >
+                            <a class="hover-text-main-two-600" href="https://neighbourfriendly.in/" target="_blank"
+                              rel="noopener noreferrer">NeighbourFriendly Rentals</a>
                           </h2>
                         </div>
                         <div class="portfolio-three-list portfolio-list">
                           <ul class="d-flex tw-gap-205 flex-wrap">
                             <li>
-                              <a
-                                class="text-uppercase text-heading fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-white tw-transition-3"
-                                href="https://neighbourfriendly.in/"
-                                target="_blank"
-                                rel="noreferrer"
-                                >NEXT.JS · SUPABASE</a
-                              >
+                              <span class="text-uppercase text-heading fw-medium d-inline-block">Next.js · React ·
+                                TypeScript</span>
                             </li>
                             <li>
-                              <a
-                                class="text-uppercase text-heading fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-white tw-transition-3"
-                                href="https://neighbourfriendly.in/"
-                                target="_blank"
-                                rel="noreferrer"
-                                >500+ MAU</a
-                              >
+                              <span class="text-uppercase text-heading fw-medium d-inline-block">Supabase · PostgreSQL ·
+                                Razorpay</span>
                             </li>
                           </ul>
                         </div>
                       </div>
                       <div>
                         <div class="portfolio-three-button">
-                          <a
-                            class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
-                            href="https://neighbourfriendly.in/"
-                            target="_blank"
-                            rel="noreferrer"
-                            aria-label="Open NeighbourFriendly"
-                            ><i class="ph ph-arrow-up-right"></i
-                          ></a>
+                          <a class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
+                            href="https://neighbourfriendly.in/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Visit NeighbourFriendly Rentals live site"><i class="ph ph-arrow-up-right"
+                              aria-hidden="true"></i></a>
                         </div>
                       </div>
                     </div>
-                    <div
-                      class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg"
-                      data-cursor="View"
-                    >
-                      <a
-                        class="d-block cursor-hide tw-rounded-lg"
-                        href="https://neighbourfriendly.in/"
-                        target="_blank"
-                        rel="noreferrer"
-                        ><img
-                          class="w-100 tw-rounded-lg"
-                          src="/assets/images/thumbs/portfolio-three-thumb1.jpg"
-                          alt="NeighbourFriendly P2P Rental Marketplace"
-                      /></a>
+                    <div class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg" data-cursor="View">
+                      <a class="d-block cursor-hide tw-rounded-lg" href="https://neighbourfriendly.in/" target="_blank"
+                        rel="noopener noreferrer"><img class="w-100 tw-rounded-lg"
+                          src="/assets/images/thumbs/portfolio-three-thumb1.webp"
+                          alt="NeighbourFriendly Rentals peer-to-peer marketplace" loading="lazy"
+                          decoding="async" /></a>
                     </div>
-                  </div>
-                  <div
-                    class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper"
-                  >
-                    <div
-                      class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2"
-                    >
+                    <div class="tw-mt-4">
+                      <p class="tw-text-base text-heading mb-2">
+                        A hyperlocal peer-to-peer rental marketplace connecting
+                        people who want to rent items with people who own
+                        them.
+                      </p>
+                      <details class="project-case-study">
+                        <summary class="tw-text-sm fw-bold text-uppercase text-main-two-600">
+                          Case Study &amp; Highlights +
+                        </summary>
+                        <div class="tw-mt-3 tw-text-sm text-heading">
+                          <p class="mb-2">
+                            <strong>Problem &amp; Contribution:</strong> Built
+                            and scaled end-to-end as sole developer—solving
+                            local asset access with authentication, real-time
+                            search, Supabase Edge Functions, and Razorpay
+                            payments.
+                          </p>
+                          <p class="mb-0">
+                            <strong>Highlights:</strong> Reached 500+
+                            monthly active users · Won First Prize at PACE
+                            NIRMAAN-25 · Deployed on custom domains.
+                          </p>
+                        </div>
+                      </details>
+                    </div>
+                  </article>
+
+                  <!-- Project 2: KisaanVaani -->
+                  <article class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper">
+                    <div class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2">
                       <div class="tw-mb-6">
                         <div>
                           <h2 class="tw-text-605 fw-medium tw-mb-4">
-                            <a
-                              class="hover-text-main-two-600"
-                              href="https://github.com/KisaanVaani/KisaanAI"
-                              target="_blank"
-                              rel="noreferrer"
-                              >KisaanVaani</a
-                            >
+                            <a class="hover-text-main-two-600" href="https://github.com/KisaanVaani/KisaanAI"
+                              target="_blank" rel="noopener noreferrer">KisaanVaani</a>
                           </h2>
                         </div>
                         <div class="portfolio-three-list portfolio-list">
                           <ul class="d-flex tw-gap-205 flex-wrap">
                             <li>
-                              <a
-                                class="text-uppercase text-heading fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-white tw-transition-3"
-                                href="https://github.com/KisaanVaani/KisaanAI"
-                                target="_blank"
-                                rel="noreferrer"
-                                >MISTRAL · SARVAM AI</a
-                              >
+                              <span class="text-uppercase text-heading fw-medium d-inline-block">Next.js ·
+                                TypeScript</span>
                             </li>
                             <li>
-                              <a
-                                class="text-uppercase text-heading fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-white tw-transition-3"
-                                href="https://github.com/KisaanVaani/KisaanAI"
-                                target="_blank"
-                                rel="noreferrer"
-                                >VOICE AI</a
-                              >
+                              <span class="text-uppercase text-heading fw-medium d-inline-block">Mistral · Sarvam AI ·
+                                APIs</span>
                             </li>
                           </ul>
                         </div>
                       </div>
                       <div class="portfolio-three-button">
-                        <a
-                          class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
-                          href="https://github.com/KisaanVaani/KisaanAI"
-                          target="_blank"
-                          rel="noreferrer"
-                          aria-label="Open KisaanVaani"
-                          ><i class="ph ph-arrow-up-right"></i
-                        ></a>
+                        <a class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
+                          href="https://github.com/KisaanVaani/KisaanAI" target="_blank" rel="noopener noreferrer"
+                          aria-label="Open KisaanVaani GitHub repository"><i class="ph ph-arrow-up-right"
+                            aria-hidden="true"></i></a>
                       </div>
                     </div>
-                    <div
-                      class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg"
-                      data-cursor="View"
-                    >
-                      <a
-                        class="d-block cursor-hide tw-rounded-lg"
-                        href="https://github.com/KisaanVaani/KisaanAI"
-                        target="_blank"
-                        rel="noreferrer"
-                        ><img
-                          class="w-100 tw-rounded-lg"
-                          src="/assets/images/thumbs/portfolio-three-thumb2.jpg"
-                          alt="KisaanVaani Agricultural Voice AI"
-                      /></a>
+                    <div class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg" data-cursor="View">
+                      <a class="d-block cursor-hide tw-rounded-lg" href="https://github.com/KisaanVaani/KisaanAI"
+                        target="_blank" rel="noopener noreferrer"><img class="w-100 tw-rounded-lg"
+                          src="/assets/images/thumbs/portfolio-three-thumb2.webp"
+                          alt="KisaanVaani multilingual phone-call AI agricultural assistant" loading="lazy"
+                          decoding="async" /></a>
                     </div>
-                  </div>
-                  <div
-                    class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper"
-                  >
-                    <div
-                      class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2"
-                    >
+                    <div class="tw-mt-4">
+                      <p class="tw-text-base text-heading mb-2">
+                        A multilingual, phone-call-based AI agricultural
+                        assistant that allows farmers to access agricultural
+                        information through voice without requiring a
+                        smartphone or internet connection.
+                      </p>
+                      <details class="project-case-study">
+                        <summary class="tw-text-sm fw-bold text-uppercase text-main-two-600">
+                          Case Study &amp; Highlights +
+                        </summary>
+                        <div class="tw-mt-3 tw-text-sm text-heading">
+                          <p class="mb-2">
+                            <strong>Problem &amp; Contribution:</strong>
+                            Designed for accessible farmer communication with
+                            a parallel data pipeline (weather, soil, and
+                            market prices) cutting response time under 2
+                            seconds using Web Speech API + Sarvam AI.
+                          </p>
+                          <p class="mb-0">
+                            <strong>Highlights:</strong> Supports Hindi,
+                            Kannada &amp; English · First Runner-Up at
+                            Krishimanthan Hackathon (60+ teams).
+                          </p>
+                        </div>
+                      </details>
+                    </div>
+                  </article>
+
+                  <!-- Project 3: SheSafe -->
+                  <article class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper">
+                    <div class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2">
                       <div class="tw-mb-6">
                         <div>
                           <h2 class="tw-text-605 fw-medium tw-mb-4">
-                            <a
-                              class="hover-text-main-two-600"
-                              href="#recognition"
-                              >Alfred AI</a
-                            >
+                            SheSafe
                           </h2>
                         </div>
                         <div class="portfolio-three-list portfolio-list">
                           <ul class="d-flex tw-gap-205 flex-wrap">
                             <li>
-                              <a
-                                class="text-uppercase text-heading fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-white tw-transition-3"
-                                href="#recognition"
-                                >FASTAPI · LANGGRAPH</a
-                              >
+                              <span class="text-uppercase text-heading fw-medium d-inline-block">Passive Safety</span>
                             </li>
                             <li>
-                              <a
-                                class="text-uppercase text-heading fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-white tw-transition-3"
-                                href="#recognition"
-                                >11-AGENT AI</a
-                              >
+                              <span class="text-uppercase text-heading fw-medium d-inline-block">1st Place · Kaushal
+                                2026</span>
                             </li>
                           </ul>
                         </div>
                       </div>
-                      <div class="portfolio-three-button">
-                        <a
-                          class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
-                          href="#recognition"
-                          aria-label="Explore Alfred AI"
-                          ><i class="ph ph-arrow-up-right"></i
-                        ></a>
-                      </div>
                     </div>
-                    <div
-                      class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg"
-                      data-cursor="View"
-                    >
-                      <a
-                        class="d-block cursor-hide tw-rounded-lg"
-                        href="#recognition"
-                        ><img
-                          class="w-100 tw-rounded-lg"
-                          src="/assets/images/thumbs/portfolio-three-thumb3.jpg"
-                          alt="Alfred AI Multi-Agent System"
-                      /></a>
+                    <div class="portfolio-thumb mb-0 tw-rounded-lg">
+                      <img class="w-100 tw-rounded-lg" src="/assets/images/thumbs/portfolio-three-thumb3.webp"
+                        alt="SheSafe passive women safety application" loading="lazy" decoding="async" />
                     </div>
-                  </div>
-                  <div
-                    class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper"
-                  >
-                    <div
-                      class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2"
-                    >
+                    <div class="tw-mt-4">
+                      <p class="tw-text-base text-heading mb-2">
+                        A passive women safety application designed to detect
+                        distress through smartphone motion patterns and
+                        automatically trigger emergency alerts.
+                      </p>
+                      <details class="project-case-study">
+                        <summary class="tw-text-sm fw-bold text-uppercase text-main-two-600">
+                          Case Study &amp; Highlights +
+                        </summary>
+                        <div class="tw-mt-3 tw-text-sm text-heading">
+                          <p class="mb-2">
+                            <strong>Problem &amp; Features:</strong> Designed
+                            to work without requiring manual emergency
+                            interaction—combining motion-based distress
+                            detection, GPS-based location sharing, emergency
+                            SMS alerts, and audio recording functionality.
+                          </p>
+                          <p class="mb-0">
+                            <strong>Achievement:</strong> First Place at
+                            Kaushal 2026.
+                          </p>
+                        </div>
+                      </details>
+                    </div>
+                  </article>
+
+                  <!-- Project 4: KrishiMitra -->
+                  <article class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper">
+                    <div class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2">
                       <div class="tw-mb-6">
                         <div>
                           <h2 class="tw-text-605 fw-medium tw-mb-4">
-                            <a
-                              class="hover-text-main-two-600"
-                              href="https://q-pro.vercel.app/"
-                              target="_blank"
-                              rel="noreferrer"
-                              >Q-Pro</a
-                            >
+                            KrishiMitra
                           </h2>
                         </div>
                         <div class="portfolio-three-list portfolio-list">
                           <ul class="d-flex tw-gap-205 flex-wrap">
                             <li>
-                              <a
-                                class="text-uppercase text-heading fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-white tw-transition-3"
-                                href="https://q-pro.vercel.app/"
-                                target="_blank"
-                                rel="noreferrer"
-                                >NEXT.JS · TAILWIND</a
-                              >
+                              <span class="text-uppercase text-heading fw-medium d-inline-block">Kannada-First AI</span>
                             </li>
                             <li>
-                              <a
-                                class="text-uppercase text-heading fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-white tw-transition-3"
-                                href="https://github.com/RIKASH04/Q-pro"
-                                target="_blank"
-                                rel="noreferrer"
-                                >SMART QUEUE</a
-                              >
+                              <span class="text-uppercase text-heading fw-medium d-inline-block">1500+ Farmers
+                                Tested</span>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="portfolio-thumb mb-0 tw-rounded-lg">
+                      <img class="w-100 tw-rounded-lg" src="/assets/images/thumbs/portfolio-three-thumb4.webp"
+                        alt="KrishiMitra Kannada-first agricultural assistant" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="tw-mt-4">
+                      <p class="tw-text-base text-heading mb-2">
+                        A Kannada-first agricultural assistant providing
+                        farmers with crop disease detection, crop
+                        recommendations, weather information, market prices,
+                        and government scheme guidance.
+                      </p>
+                      <details class="project-case-study">
+                        <summary class="tw-text-sm fw-bold text-uppercase text-main-two-600">
+                          Case Study &amp; Highlights +
+                        </summary>
+                        <div class="tw-mt-3 tw-text-sm text-heading">
+                          <p class="mb-2">
+                            <strong>Highlights:</strong> Kannada-first
+                            experience · AI-based agricultural assistance ·
+                            Tested live with 1500+ farmers at events across
+                            Hassan and Moggemane.
+                          </p>
+                          <p class="mb-0">
+                            <strong>Achievement:</strong> Second Prize at
+                            Eureka Pitching Competition, NEC 2026, e-Cell IIT
+                            Bombay · Qualified for the Zonal Round.
+                          </p>
+                        </div>
+                      </details>
+                    </div>
+                  </article>
+
+                  <!-- Project 5: Alfred AI -->
+                  <article class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper">
+                    <div class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2">
+                      <div class="tw-mb-6">
+                        <div>
+                          <h2 class="tw-text-605 fw-medium tw-mb-4">
+                            Alfred AI
+                          </h2>
+                        </div>
+                        <div class="portfolio-three-list portfolio-list">
+                          <ul class="d-flex tw-gap-205 flex-wrap">
+                            <li>
+                              <span class="text-uppercase text-heading fw-medium d-inline-block">Next.js ·
+                                FastAPI</span>
+                            </li>
+                            <li>
+                              <span class="text-uppercase text-heading fw-medium d-inline-block">LangGraph ·
+                                Mistral</span>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="portfolio-thumb mb-0 tw-rounded-lg">
+                      <img class="w-100 tw-rounded-lg" src="/assets/images/thumbs/portfolio-two-thumb1.webp"
+                        alt="Alfred AI multi-agent recursive learning system" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="tw-mt-4">
+                      <p class="tw-text-base text-heading mb-2">
+                        An AI-powered multi-agent recursive learning and
+                        concept exploration system.
+                      </p>
+                      <details class="project-case-study">
+                        <summary class="tw-text-sm fw-bold text-uppercase text-main-two-600">
+                          Internal Project Overview +
+                        </summary>
+                        <div class="tw-mt-3 tw-text-sm text-heading">
+                          <p class="mb-2">
+                            <strong>Architecture:</strong> Built with Next.js,
+                            FastAPI, LangGraph, and Mistral to orchestrate an
+                            11-agent recursive concept exploration pipeline.
+                          </p>
+                          <p class="mb-0">
+                            <strong>Highlights:</strong> 11-agent recursive
+                            concept exploration · Built-in hallucination
+                            checks · Live execution visualization.
+                          </p>
+                        </div>
+                      </details>
+                    </div>
+                  </article>
+
+                  <!-- Project 6: Q-Pro -->
+                  <article class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper">
+                    <div class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2">
+                      <div class="tw-mb-6">
+                        <div>
+                          <h2 class="tw-text-605 fw-medium tw-mb-4">
+                            <a class="hover-text-main-two-600" href="https://q-pro.vercel.app/" target="_blank"
+                              rel="noopener noreferrer">Q-Pro</a>
+                          </h2>
+                        </div>
+                        <div class="portfolio-three-list portfolio-list">
+                          <ul class="d-flex tw-gap-205 flex-wrap">
+                            <li>
+                              <a class="text-uppercase text-heading fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-white tw-transition-3"
+                                href="https://q-pro.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                            </li>
+                            <li>
+                              <a class="text-uppercase text-heading fw-medium position-relative z-1 hover-bg-main-two-600 hover-border-main-two-600 hover-text-white tw-transition-3"
+                                href="https://github.com/RIKASH04/Q-pro" target="_blank"
+                                rel="noopener noreferrer">GitHub Repo</a>
                             </li>
                           </ul>
                         </div>
                       </div>
                       <div class="portfolio-three-button">
-                        <a
-                          class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
-                          href="https://q-pro.vercel.app/"
-                          target="_blank"
-                          rel="noreferrer"
-                          aria-label="Open Q-Pro"
-                          ><i class="ph ph-arrow-up-right"></i
-                        ></a>
+                        <a class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
+                          href="https://q-pro.vercel.app/" target="_blank" rel="noopener noreferrer"
+                          aria-label="Open Q-Pro live demo"><i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
                       </div>
                     </div>
-                    <div
-                      class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg"
-                      data-cursor="View"
-                    >
-                      <a
-                        class="d-block cursor-hide tw-rounded-lg"
-                        href="https://q-pro.vercel.app/"
-                        target="_blank"
-                        rel="noreferrer"
-                        ><img
-                          class="w-100 tw-rounded-lg"
-                          src="/assets/images/thumbs/portfolio-three-thumb4.jpg"
-                          alt="Q-Pro Smart Queue Management"
-                      /></a>
+                    <div class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg" data-cursor="View">
+                      <a class="d-block cursor-hide tw-rounded-lg" href="https://q-pro.vercel.app/" target="_blank"
+                        rel="noopener noreferrer"><img class="w-100 tw-rounded-lg"
+                          src="/assets/images/thumbs/portfolio-two-thumb2.webp"
+                          alt="Q-Pro Smart Queue Management System" loading="lazy" decoding="async" /></a>
                     </div>
-                  </div>
+                    <div class="tw-mt-4">
+                      <p class="tw-text-base text-heading mb-2">
+                        A Smart Queue Management System with QR-based access,
+                        real-time updates, and an administrative dashboard.
+                      </p>
+                      <details class="project-case-study">
+                        <summary class="tw-text-sm fw-bold text-uppercase text-main-two-600">
+                          Case Study &amp; Highlights +
+                        </summary>
+                        <div class="tw-mt-3 tw-text-sm text-heading">
+                          <p class="mb-0">
+                            <strong>Highlights:</strong> QR-powered virtual
+                            queue entry, live queue status updates, and a
+                            centralized administrative dashboard.
+                          </p>
+                        </div>
+                      </details>
+                    </div>
+                  </article>
+
                   <div
-                    class="about-three-counter portfolio-three-counter d-inline-block position-absolute bottom-0 start-0"
-                  >
+                    class="about-three-counter portfolio-three-counter d-inline-block position-absolute bottom-0 start-0">
                     <div class="tw-hover-btn-wrapper d-inline-block">
-                      <a
-                        class="tw-btn-circle tw-hover-btn-item tw-hover-btn tw-w-160-px tw-h-160-px lh-1 d-inline-flex justify-content-center align-items-center rounded-circle position-relative overflow-hidden"
-                        href="https://github.com/RIKASH04"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
+                      <a class="tw-btn-circle tw-hover-btn-item tw-hover-btn tw-w-160-px tw-h-160-px lh-1 d-inline-flex justify-content-center align-items-center rounded-circle position-relative overflow-hidden"
+                        href="https://github.com/RIKASH04" target="_blank" rel="noopener noreferrer">
                         <span class="d-flex flex-column justify-content-center">
-                          <span
-                            class="text-heading fw-bold tw-transition-3 tw-text-2xl fw-semibold"
-                            >Discover <br />
-                            More on GitHub <i class="ph ph-arrow-up-right"></i
-                          ></span>
+                          <span class="text-heading fw-bold tw-transition-3 tw-text-2xl fw-semibold">Discover <br />
+                            More on GitHub
+                            <i class="ph ph-arrow-up-right" aria-hidden="true"></i></span>
                         </span>
                         <i class="tw-btn-circle-dot bg-main-two-600"></i>
                       </a>
@@ -1399,361 +1390,460 @@
                 </div>
               </div>
             </div>
+
           </div>
         </section>
 
-        <div
-          id="recognition"
-          class="feature-three-area py-120 position-relative z-1"
-        >
+        <!-- ==================== Selected Client Projects Section ==================== -->
+        <section class="about-three-area py-120 position-relative z-2 bg-white">
           <div class="container tw-container-1800-px">
+            <div class="row">
+              <div class="col-12 tw-mb-8">
+                <span class="text-main-two-600 fw-bold text-uppercase tw-text-sm d-inline-block tw-mb-2">Meridian Labs ·
+                  Client Work</span>
+                <h2 class="tw-text-10 text-heading fw-semibold">
+                  Selected Client Projects
+                </h2>
+              </div>
+              <div class="col-xl-4 col-lg-6 tw-mb-6">
+                <article
+                  class="tw-p-705 tw-rounded-lg border border-dark border-opacity-25 h-100 d-flex flex-column justify-content-between">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-start tw-mb-4">
+                      <h3 class="tw-text-2xl fw-semibold text-heading mb-0">
+                        <a class="hover-text-main-two-600" href="https://www.clensifilters.com/" target="_blank"
+                          rel="noopener noreferrer">ClensiFilters</a>
+                      </h3>
+                      <a class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
+                        href="https://www.clensifilters.com/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Visit ClensiFilters"><i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+                    </div>
+                    <p class="tw-text-base text-heading mb-0">
+                      Built and launched a production-ready product website
+                      for an Abu Dhabi-based client (Clensi Aquaguard Shower
+                      Filter) with end-to-end Stripe payments.
+                    </p>
+                  </div>
+                </article>
+              </div>
+              <div class="col-xl-4 col-lg-6 tw-mb-6">
+                <article
+                  class="tw-p-705 tw-rounded-lg border border-dark border-opacity-25 h-100 d-flex flex-column justify-content-between">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-start tw-mb-4">
+                      <h3 class="tw-text-2xl fw-semibold text-heading mb-0">
+                        <a class="hover-text-main-two-600" href="https://wagyuprimeuae.com/" target="_blank"
+                          rel="noopener noreferrer">Wagyu Prime UAE</a>
+                      </h3>
+                      <a class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
+                        href="https://wagyuprimeuae.com/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Visit Wagyu Prime UAE"><i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+                    </div>
+                    <p class="tw-text-base text-heading mb-0">
+                      Built an e-commerce website for Wagyu Premier UAE, a
+                      luxury meat brand.
+                    </p>
+                  </div>
+                </article>
+              </div>
+              <div class="col-xl-4 col-lg-12 tw-mb-6">
+                <article
+                  class="tw-p-705 tw-rounded-lg border border-dark border-opacity-25 h-100 d-flex flex-column justify-content-between">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-start tw-mb-4">
+                      <h3 class="tw-text-2xl fw-semibold text-heading mb-0">
+                        <a class="hover-text-main-two-600" href="https://jcevents.in/" target="_blank"
+                          rel="noopener noreferrer">JC Event Management</a>
+                      </h3>
+                      <a class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
+                        href="https://jcevents.in/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Visit JC Event Management"><i class="ph ph-arrow-up-right"
+                          aria-hidden="true"></i></a>
+                    </div>
+                    <p class="tw-text-base text-heading mb-0">
+                      An event platform built to support end-to-end event
+                      activities (jcevents.in).
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== Experience Section ==================== -->
+        <section id="experience" class="service-three-area bg-black pt-120 tw-pb-15 position-relative z-2">
+          <div class="container tw-container-1800-px">
+            <div class="row tw-mb-15">
+              <div class="col-xl-12">
+                <span class="text-main-600 fw-bold text-uppercase tw-text-sm d-inline-block tw-mb-3">Work
+                  Experience</span>
+                <h2 class="tw-text-15 text-white tw-char-animation">
+                  Experience
+                </h2>
+              </div>
+            </div>
+            <div class="row g-4">
+              <div class="col-xl-12">
+                <article class="tw-p-705 tw-rounded-lg border border-secondary border-opacity-25 h-100"
+                  data-aos="fade-up" data-aos-duration="1000" data-aos-delay="150">
+                  <div class="d-flex justify-content-between align-items-start flex-wrap tw-gap-3 tw-mb-4">
+                    <div>
+                      <span class="text-main-600 fw-bold tw-text-sm">2026 – Present</span>
+                      <h3 class="tw-text-2xl text-white fw-semibold tw-mt-1">
+                        Co-Founder &amp; Developer — Meridian Labs
+                      </h3>
+                    </div>
+                    <a class="text-main-600 tw-text-sm fw-bold hover-underline" href="https://www.meridianlabss.com/"
+                      target="_blank" rel="noopener noreferrer">meridianlabss.com
+                      <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+                  </div>
+                  <p class="text-white opacity-75 tw-text-base tw-mb-6">
+                    A technology-focused development agency working on
+                    websites, applications, AI solutions, and digital
+                    products.
+                  </p>
+                  <ul class="text-white tw-text-sm d-flex flex-column tw-gap-2 mb-0 ps-3">
+                    <li>Full-stack application development</li>
+                    <li>Client website development (ClensiFilters, Wagyu Prime UAE, jcevents.in)</li>
+                    <li>Backend and database integration</li>
+                    <li>Payment gateway integration (Stripe)</li>
+                    <li>AI-powered application development</li>
+                    <li>Deployment and maintenance</li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== Achievements & Recognition Section ==================== -->
+        <section id="recognition" class="feature-three-area py-120 position-relative z-1">
+          <div class="container tw-container-1800-px">
+            <div class="row tw-mb-10">
+              <div class="col-xl-12">
+                <span class="text-main-600 fw-bold text-uppercase tw-text-sm d-inline-block tw-mb-2">Honors &amp;
+                  Hackathons</span>
+                <h2 class="tw-text-15 text-white tw-char-animation">
+                  Achievements &amp; Recognition
+                </h2>
+              </div>
+            </div>
             <div class="row">
               <div class="col-xl-12">
                 <div class="feature-three-wrapper hover__widget">
-                  <div
-                    class="feature-three-single current hover__reveal-item"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="200"
-                  >
-                    <div
-                      class="feature-three-item d-flex justify-content-between align-items-center"
-                    >
+                  <div class="feature-three-single current hover__reveal-item" data-aos="fade-up"
+                    data-aos-duration="1000" data-aos-delay="200">
+                    <div class="feature-three-item d-flex justify-content-between align-items-center">
                       <div class="feature-three-left d-flex align-items-center">
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20"
-                            >01</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20">01</span>
                         </div>
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px"
-                            >Kaushal</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px">Kaushal</span>
                         </div>
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                            >First Place — SheSafe (Women Safety Tech)</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block">First
+                            Place — SheSafe (Passive Women Safety App)</span>
                         </div>
                       </div>
                       <div>
                         <span
-                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                          >2026</span
-                        >
+                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block">2026</span>
                       </div>
                     </div>
-                    <div
-                      class="hover__reveal-bg bg-img"
-                      data-background-image="/assets/images/thumbs/feature-three-thumb1.jpg"
-                    ></div>
+                    <div class="hover__reveal-bg bg-img"
+                      data-background-image="/assets/images/thumbs/feature-three-thumb1.webp"></div>
                   </div>
-                  <div
-                    class="feature-three-single hover__reveal-item"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="200"
-                  >
-                    <div
-                      class="feature-three-item d-flex justify-content-between align-items-center"
-                    >
+
+                  <div class="feature-three-single hover__reveal-item" data-aos="fade-up" data-aos-duration="1000"
+                    data-aos-delay="200">
+                    <div class="feature-three-item d-flex justify-content-between align-items-center">
                       <div class="feature-three-left d-flex align-items-center">
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20"
-                            >02</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20">02</span>
                         </div>
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px"
-                            >KrishiManthan</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px">Krishimanthan</span>
                         </div>
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                            >First Runner-Up — KisaanVaani · 60+ Teams</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block">First
+                            Runner-Up — KisaanVaani · 60+ Teams</span>
                         </div>
                       </div>
                       <div>
                         <span
-                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                          >2026</span
-                        >
+                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block">Hackathon</span>
                       </div>
                     </div>
-                    <div
-                      class="hover__reveal-bg bg-img"
-                      data-background-image="/assets/images/thumbs/portfolio-two-thumb1.jpg"
-                    ></div>
+                    <div class="hover__reveal-bg bg-img"
+                      data-background-image="/assets/images/thumbs/portfolio-two-thumb1.webp"></div>
                   </div>
-                  <div
-                    class="feature-three-single hover__reveal-item"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="200"
-                  >
-                    <div
-                      class="feature-three-item d-flex justify-content-between align-items-center"
-                    >
+
+                  <div class="feature-three-single hover__reveal-item" data-aos="fade-up" data-aos-duration="1000"
+                    data-aos-delay="200">
+                    <div class="feature-three-item d-flex justify-content-between align-items-center">
                       <div class="feature-three-left d-flex align-items-center">
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20"
-                            >03</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20">03</span>
                         </div>
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px"
-                            >Eureka NEC</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px">Eureka
+                            NEC</span>
                         </div>
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                            >Second Prize — KrishiMitra · IIT Bombay</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block">Second
+                            Prize — KrishiMitra · e-Cell IIT Bombay</span>
                         </div>
                       </div>
                       <div>
                         <span
-                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                          >2026</span
-                        >
+                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block">2026</span>
                       </div>
                     </div>
-                    <div
-                      class="hover__reveal-bg bg-img"
-                      data-background-image="/assets/images/thumbs/portfolio-two-thumb2.jpg"
-                    ></div>
+                    <div class="hover__reveal-bg bg-img"
+                      data-background-image="/assets/images/thumbs/portfolio-two-thumb2.webp"></div>
                   </div>
-                  <div
-                    class="feature-three-single hover__reveal-item"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="200"
-                  >
-                    <div
-                      class="feature-three-item d-flex justify-content-between align-items-center"
-                    >
+
+                  <div class="feature-three-single hover__reveal-item" data-aos="fade-up" data-aos-duration="1000"
+                    data-aos-delay="200">
+                    <div class="feature-three-item d-flex justify-content-between align-items-center">
                       <div class="feature-three-left d-flex align-items-center">
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20"
-                            >04</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20">04</span>
                         </div>
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px"
-                            >Nirmaan</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px">NIRMAAN-25</span>
                         </div>
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                            >Winner — NeighbourFriendly Rentals</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block">Winner
+                            — NeighbourFriendly Rentals (PACE)</span>
                         </div>
                       </div>
                       <div>
                         <span
-                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                          >2025</span
-                        >
+                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block">2025</span>
                       </div>
                     </div>
-                    <div
-                      class="hover__reveal-bg bg-img"
-                      data-background-image="/assets/images/thumbs/portfolio-two-thumb3.jpg"
-                    ></div>
+                    <div class="hover__reveal-bg bg-img"
+                      data-background-image="/assets/images/thumbs/portfolio-two-thumb3.webp"></div>
                   </div>
-                  <div
-                    class="feature-three-single hover__reveal-item"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="200"
-                  >
-                    <div
-                      class="feature-three-item d-flex justify-content-between align-items-center"
-                    >
+
+                  <div class="feature-three-single hover__reveal-item" data-aos="fade-up" data-aos-duration="1000"
+                    data-aos-delay="200">
+                    <div class="feature-three-item d-flex justify-content-between align-items-center">
                       <div class="feature-three-left d-flex align-items-center">
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20"
-                            >05</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20">05</span>
                         </div>
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px"
-                            >Embers</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px">Embers</span>
                         </div>
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                            >Third Place — Project Expo · 45+ Teams</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block">Third
+                            Place — National-Level Project Expo (45+ Teams)</span>
                         </div>
                       </div>
                       <div>
                         <span
-                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                          >2025</span
-                        >
+                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block">Expo</span>
                       </div>
                     </div>
-                    <div
-                      class="hover__reveal-bg bg-img"
-                      data-background-image="/assets/images/thumbs/portfolio-two-thumb4.jpg"
-                    ></div>
+                    <div class="hover__reveal-bg bg-img"
+                      data-background-image="/assets/images/thumbs/portfolio-two-thumb4.webp"></div>
                   </div>
-                  <div
-                    class="feature-three-single hover__reveal-item"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="200"
-                  >
-                    <div
-                      class="feature-three-item d-flex justify-content-between align-items-center"
-                    >
+
+                  <div class="feature-three-single hover__reveal-item" data-aos="fade-up" data-aos-duration="1000"
+                    data-aos-delay="200">
+                    <div class="feature-three-item d-flex justify-content-between align-items-center">
                       <div class="feature-three-left d-flex align-items-center">
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20"
-                            >06</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20">06</span>
                         </div>
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px"
-                            >Meridian</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px">Hackmarch
+                            2.0</span>
                         </div>
                         <div>
                           <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                            >Co-Founder &amp; Developer — Meridian Labs</span
-                          >
+                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block">Finalist
+                            — Hackmarch 2.0</span>
                         </div>
                       </div>
                       <div>
                         <span
-                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                          >NOW</span
-                        >
+                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block">Finalist</span>
                       </div>
                     </div>
-                    <div
-                      class="hover__reveal-bg bg-img"
-                      data-background-image="/assets/images/thumbs/portfolio-thumb1.jpg"
-                    ></div>
+                    <div class="hover__reveal-bg bg-img"
+                      data-background-image="/assets/images/thumbs/portfolio-thumb1.webp"></div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
+        </section>
 
+        <!-- ==================== Education & Certifications Section ==================== -->
+        <section id="education" class="about-three-area py-120 position-relative z-1">
+          <div class="container tw-container-1800-px">
+            <div class="row g-5 align-items-start">
+              <div class="col-xl-6">
+                <span class="text-main-two-600 fw-bold text-uppercase tw-text-sm d-inline-block tw-mb-3">Academic
+                  Background</span>
+                <h2 class="tw-text-15 text-heading tw-mb-8 tw-char-animation">
+                  Education
+                </h2>
+                <div class="banner-three-counter-item tw-rounded-md position-relative tw-p-705" data-aos="fade-up"
+                  data-aos-duration="1000" data-aos-delay="150">
+                  <span class="text-main-two-600 fw-bold tw-text-sm d-inline-block tw-mb-2">2023 – 2027 · Affiliated to
+                    VTU</span>
+                  <h3 class="tw-text-2xl fw-semibold text-heading tw-mb-2">
+                    P.A. College of Engineering, Mangaluru
+                  </h3>
+                  <p class="tw-text-lg text-heading tw-mb-4">
+                    Bachelor of Engineering — Computer Science &amp;
+                    Engineering
+                  </p>
+                  <div class="tw-text-3xl fw-bold text-heading font-heading">
+                    CGPA: 8.44
+                  </div>
+                </div>
+              </div>
 
-        <section
-          id="contact"
-          class="footer-three-area pt-120 tw-pb-10 position-relative z-1"
-        >
+              <div class="col-xl-6">
+                <span class="text-main-two-600 fw-bold text-uppercase tw-text-sm d-inline-block tw-mb-3">Verified
+                  Credentials</span>
+                <h2 class="tw-text-15 text-heading tw-mb-8 tw-char-animation">
+                  Certifications
+                </h2>
+                <div class="row g-3" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="250">
+                  <div class="col-md-6">
+                    <div class="banner-three-counter-item tw-rounded-md tw-p-705 h-100">
+                      <h3 class="tw-text-xl fw-semibold text-heading tw-mb-1">
+                        AI Tools
+                      </h3>
+                      <p class="tw-text-base text-heading mb-0">Be10x</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="banner-three-counter-item tw-rounded-md tw-p-705 h-100">
+                      <h3 class="tw-text-xl fw-semibold text-heading tw-mb-1">
+                        Generative AI
+                      </h3>
+                      <p class="tw-text-base text-heading mb-0">NxtWave</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="banner-three-counter-item tw-rounded-md tw-p-705 h-100">
+                      <h3 class="tw-text-xl fw-semibold text-heading tw-mb-1">
+                        C &amp; Python
+                      </h3>
+                      <p class="tw-text-base text-heading mb-0">
+                        Spoken Tutorial, IIT Bombay
+                      </p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="banner-three-counter-item tw-rounded-md tw-p-705 h-100">
+                      <h3 class="tw-text-xl fw-semibold text-heading tw-mb-1">
+                        Big Data 101
+                      </h3>
+                      <p class="tw-text-base text-heading mb-0">IBM</p>
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="banner-three-counter-item tw-rounded-md tw-p-705 h-100">
+                      <h3 class="tw-text-xl fw-semibold text-heading tw-mb-1">
+                        Cloud Computing
+                      </h3>
+                      <p class="tw-text-base text-heading mb-0">NPTEL</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== Contact & Footer Section ==================== -->
+        <section id="contact" class="footer-three-area pt-120 tw-pb-10 position-relative z-1">
           <div class="container tw-container-1800-px">
             <div class="row justify-content-between pb-120">
               <div class="col-xl-5 col-lg-6">
-                <div
-                  class="footer-three-top-left tw-me-25"
-                  data-aos="fade-up"
-                  data-aos-duration="1000"
-                  data-aos-delay="200"
-                >
+                <div class="footer-three-top-left tw-me-25" data-aos="fade-up" data-aos-duration="1000"
+                  data-aos-delay="200">
                   <div class="tw-mb-9">
                     <h2 class="tw-text-15 text-white tw-char-animation">
                       Let’s create something meaningful
                     </h2>
                   </div>
-                  <div
-                    class="d-inline-flex align-items-center tw-gap-6 tw-mb-10 flex-wrap"
-                  >
-                    <a
-                      class="tw-text-2xl fw-medium text-main-600 hover-underline hover-text-white"
-                      href="mailto:rikashrikash04@gmail.com"
-                      >rikashrikash04@gmail.com</a
-                    >
+                  <div class="d-inline-flex align-items-center tw-gap-6 tw-mb-10 flex-wrap">
+                    <a class="tw-text-2xl fw-medium text-main-600 hover-underline hover-text-white"
+                      href="mailto:rikashrikash04@gmail.com">rikashrikash04@gmail.com</a>
                     <span class="tw-text-2xl fw-medium text-main-600">//</span>
-                    <a
-                      class="tw-text-2xl fw-medium text-main-600 hover-underline hover-text-white"
-                      href="https://github.com/RIKASH04"
-                      target="_blank"
-                      rel="noreferrer"
-                      >github.com/RIKASH04</a
-                    >
+                    <a class="tw-text-2xl fw-medium text-main-600 hover-underline hover-text-white"
+                      href="https://www.meridianlabss.com/" target="_blank"
+                      rel="noopener noreferrer">meridianlabss.com</a>
                   </div>
-                  <div
-                    class="footer-three-top-info tw-p-705 tw-rounded-lg d-flex tw-gap-6"
-                  >
+                  <div class="footer-three-top-info tw-p-705 tw-rounded-lg d-flex tw-gap-6">
                     <div class="footer-three-top-thumb tw-w-160-px">
-                      <img
-                        class="tw-rounded-lg w-100"
-                        src="/images/rikash-profile.webp"
-                        alt="P. Hassanul Rikash"
-                        style="
-                          aspect-ratio: 1 / 1;
-                          object-fit: cover;
-                          object-position: top;
-                        "
-                      />
+                      <img class="tw-rounded-lg w-100" src="/images/rikash-profile.webp" alt="P. Hassanul Rikash"
+                        loading="lazy" decoding="async" style="
+                            aspect-ratio: 1 / 1;
+                            object-fit: cover;
+                            object-position: top;
+                          " />
                     </div>
-                    <div
-                      class="footer-three-top-content d-flex justify-content-between flex-column"
-                    >
+                    <div class="footer-three-top-content d-flex justify-content-between flex-column">
                       <div>
                         <h3 class="tw-text-xl text-white tw-mb-2">
                           P. Hassanul Rikash
                         </h3>
                         <p class="text-white">
-                          AI &amp; Full-Stack Developer · Co-Founder, Meridian
+                          AI &amp; Full Stack Developer · Co-Founder, Meridian
                           Labs
                         </p>
                       </div>
                       <div class="footer-three-social">
                         <ul class="d-flex align-items-center tw-gap-1">
                           <li>
-                            <a
-                              class="tw-w-11 tw-h-101 lh-1 d-inline-flex align-items-center justify-content-center tw-rounded-lg tw-text-xl text-heading hover-bg-main-600 hover-text-heading"
-                              href="https://github.com/RIKASH04"
-                              target="_blank"
-                              rel="noreferrer"
-                              aria-label="GitHub"
-                              ><i class="ph ph-github-logo"></i
-                            ></a>
+                            <a class="tw-w-11 tw-h-101 lh-1 d-inline-flex align-items-center justify-content-center tw-rounded-lg tw-text-xl text-heading hover-bg-main-600 hover-text-heading"
+                              href="https://github.com/RIKASH04" target="_blank" rel="noopener noreferrer"
+                              aria-label="GitHub"><i class="ph ph-github-logo" aria-hidden="true"></i></a>
                           </li>
                           <li>
-                            <a
-                              class="tw-w-11 tw-h-101 lh-1 d-inline-flex align-items-center justify-content-center tw-rounded-lg tw-text-xl text-heading hover-bg-main-600 hover-text-heading"
-                              href="https://www.linkedin.com/in/p-hasanul-rikash-a155b2304/"
-                              target="_blank"
-                              rel="noreferrer"
-                              aria-label="LinkedIn"
-                              ><i class="ph ph-linkedin-logo"></i
-                            ></a>
+                            <a class="tw-w-11 tw-h-101 lh-1 d-inline-flex align-items-center justify-content-center tw-rounded-lg tw-text-xl text-heading hover-bg-main-600 hover-text-heading"
+                              href="https://www.linkedin.com/in/p-hasanul-rikash-a155b2304/" target="_blank"
+                              rel="noopener noreferrer" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"
+                                aria-hidden="true"></i></a>
                           </li>
                           <li>
-                            <a
-                              class="tw-w-11 tw-h-101 lh-1 d-inline-flex align-items-center justify-content-center tw-rounded-lg tw-text-xl text-heading hover-bg-main-600 hover-text-heading"
-                              href="mailto:rikashrikash04@gmail.com"
-                              aria-label="Email"
-                              ><i class="ph ph-envelope"></i
-                            ></a>
+                            <a class="tw-w-11 tw-h-101 lh-1 d-inline-flex align-items-center justify-content-center tw-rounded-lg tw-text-xl text-heading hover-bg-main-600 hover-text-heading"
+                              href="mailto:rikashrikash04@gmail.com" aria-label="Email"><i class="ph ph-envelope"
+                                aria-hidden="true"></i></a>
+                          </li>
+                          <li>
+                            <a class="tw-w-11 tw-h-101 lh-1 d-inline-flex align-items-center justify-content-center tw-rounded-lg tw-text-xl text-heading hover-bg-main-600 hover-text-heading"
+                              href="https://www.meridianlabss.com/" target="_blank" rel="noopener noreferrer"
+                              aria-label="Meridian Labs"><i class="ph ph-globe" aria-hidden="true"></i></a>
                           </li>
                         </ul>
                       </div>
@@ -1762,59 +1852,55 @@
                 </div>
               </div>
               <div class="col-xl-6 col-lg-6">
-                <div
-                  class="footer-three-form"
-                  data-aos="fade-up"
-                  data-aos-duration="1000"
-                  data-aos-delay="300"
-                >
-                  <form
-                    action="mailto:rikashrikash04@gmail.com"
-                    method="post"
-                    enctype="text/plain"
-                  >
+                <div class="footer-three-form" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+                  <form id="portfolio-contact-form" novalidate>
+                    <!-- Honeypot field for spam protection -->
+                    <div class="hp-field" aria-hidden="true">
+                      <label for="contact-website">Website</label>
+                      <input id="contact-website" type="text" name="website" tabindex="-1" autocomplete="off" />
+                    </div>
                     <div class="row">
-                      <div class="col-xl-12">
+                      <div class="col-xl-6">
                         <div class="position-relative tw-mb-7">
-                          <input
-                            type="text"
-                            name="name"
-                            required
+                          <label for="contact-name" class="visually-hidden">Your Name</label>
+                          <input id="contact-name" type="text" name="name" required minlength="2"
                             class="form-control bg-transparent shadow-none tw-rounded-lg text-white tw-ps-7 tw-pe-13 tw-placeholder-text-neutral-100 focus-border-main-600 tw-h-18 focus-tw-placeholder-text-hidden tw-placeholder-transition-2"
-                            placeholder="Your Name"
-                          />
+                            placeholder="Your Name" />
+                        </div>
+                      </div>
+                      <div class="col-xl-6">
+                        <div class="position-relative tw-mb-7">
+                          <label for="contact-email" class="visually-hidden">Email Address</label>
+                          <input id="contact-email" type="email" name="email" required
+                            class="form-control bg-transparent shadow-none tw-rounded-lg text-white tw-ps-7 tw-pe-13 tw-placeholder-text-neutral-100 focus-border-main-600 tw-h-18 focus-tw-placeholder-text-hidden tw-placeholder-transition-2"
+                            placeholder="Email Address" />
                         </div>
                       </div>
                       <div class="col-xl-12">
                         <div class="position-relative tw-mb-7">
-                          <input
-                            type="email"
-                            name="email"
-                            required
+                          <label for="contact-subject" class="visually-hidden">Subject</label>
+                          <input id="contact-subject" type="text" name="subject" required minlength="3"
                             class="form-control bg-transparent shadow-none tw-rounded-lg text-white tw-ps-7 tw-pe-13 tw-placeholder-text-neutral-100 focus-border-main-600 tw-h-18 focus-tw-placeholder-text-hidden tw-placeholder-transition-2"
-                            placeholder="Email Address"
-                          />
+                            placeholder="Subject" />
                         </div>
                       </div>
                       <div class="col-xl-12">
                         <div class="position-relative tw-mb-7">
-                          <textarea
-                            name="message"
-                            required
+                          <label for="contact-message" class="visually-hidden">Message</label>
+                          <textarea id="contact-message" name="message" required minlength="10"
                             class="form-control bg-transparent shadow-none tw-h-196-px tw-rounded-lg text-white tw-ps-7 tw-pe-13 tw-placeholder-text-neutral-100 focus-border-main-600 focus-tw-placeholder-text-hidden tw-placeholder-transition-2"
-                            placeholder="Tell me about your project or role"
-                          ></textarea>
+                            placeholder="Tell me about your project or role"></textarea>
                         </div>
                       </div>
                       <div class="col-xl-12">
                         <div class="contact-button">
-                          <button
-                            type="submit"
-                            class="tw-hover-btn bg-main-600 text-heading tw-text-xl fw-bold tw-py-4 tw-px-10 d-inline-flex justify-content-center w-100 hover-text-heading hover-bg-white tw-transition-3 tw-rounded-lg"
-                          >
+                          <button id="contact-submit-btn" type="submit"
+                            class="tw-hover-btn bg-main-600 text-heading tw-text-xl fw-bold tw-py-4 tw-px-10 d-inline-flex justify-content-center w-100 hover-text-heading hover-bg-white tw-transition-3 tw-rounded-lg">
                             submit message
                           </button>
                         </div>
+                        <p id="contact-form-status" class="tw-text-sm text-white tw-mt-4 mb-0" role="status"
+                          aria-live="polite"></p>
                       </div>
                     </div>
                   </form>
@@ -1826,65 +1912,45 @@
             <div class="container-fluid gx-0">
               <div class="row">
                 <div class="col-xl-12">
-                  <div
-                    class="footer-three-middile d-flex align-items-center justify-content-between"
-                  >
-                    <div
-                      data-aos="fade-up"
-                      data-aos-duration="1000"
-                      data-aos-delay="200"
-                    >
+                  <div class="footer-three-middile d-flex align-items-center justify-content-between">
+                    <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
                       <h4 class="tw-text-2xl text-white tw-mb-2">
                         Quick Links
                       </h4>
                       <ul class="d-flex tw-gap-2 flex-wrap">
                         <li>
-                          <a class="tw-text-lg text-white" href="#top"
-                            >Home,</a
-                          >
+                          <a class="tw-text-lg text-white" href="#top">Home,</a>
                         </li>
                         <li>
-                          <a class="tw-text-lg text-white" href="#about"
-                            >About Me,
-                          </a>
+                          <a class="tw-text-lg text-white" href="#about">About,</a>
                         </li>
                         <li>
-                          <a class="tw-text-lg text-white" href="#work"
-                            >Portfolio,
-                          </a>
+                          <a class="tw-text-lg text-white" href="#skills">Skills,</a>
                         </li>
                         <li>
-                          <a class="tw-text-lg text-white" href="#services"
-                            >Expertise,
-                          </a>
+                          <a class="tw-text-lg text-white" href="#work">Projects,</a>
                         </li>
                         <li>
-                          <a class="tw-text-lg text-white" href="#contact"
-                            >Contact
-                          </a>
+                          <a class="tw-text-lg text-white" href="#experience">Experience,</a>
+                        </li>
+                        <li>
+                          <a class="tw-text-lg text-white" href="#recognition">Achievements,</a>
+                        </li>
+                        <li>
+                          <a class="tw-text-lg text-white" href="#education">Education,</a>
+                        </li>
+                        <li>
+                          <a class="tw-text-lg text-white" href="#contact">Contact</a>
                         </li>
                       </ul>
                     </div>
-                    <div
-                      data-aos="fade-up"
-                      data-aos-duration="1000"
-                      data-aos-delay="300"
-                    >
-                      <a
-                        class="footer-three-back-to-top tw-w-170 tw-h-170 lh-1 d-inline-flex justify-content-center align-items-center bg-main-two-600 text-white tw-text-3xl rounded-circle"
-                        href="#top"
-                        aria-label="Back to top"
-                        ><i class="ph ph-arrow-up"></i
-                      ></a>
+                    <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+                      <a class="footer-three-back-to-top tw-w-170 tw-h-170 lh-1 d-inline-flex justify-content-center align-items-center bg-main-two-600 text-white tw-text-3xl rounded-circle"
+                        href="#top" aria-label="Back to top"><i class="ph ph-arrow-up" aria-hidden="true"></i></a>
                     </div>
-                    <div
-                      class="text-lg-end"
-                      data-aos="fade-up"
-                      data-aos-duration="1000"
-                      data-aos-delay="400"
-                    >
+                    <div class="text-lg-end" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
                       <h4 class="tw-text-2xl text-white tw-mb-2">
-                        Mangaluru, India
+                        Mangaluru, Karnataka, India
                       </h4>
                       <p class="tw-text-lg text-white">
                         © 2026 P. Hassanul Rikash. All rights reserved
@@ -1909,54 +1975,118 @@
             </div>
           </div>
           <div>
-            <img
-              class="position-absolute top-0 start-0 z-n1"
-              src="/assets/images/shapes/footer-three-bg-shape.png"
-              alt="shape"
-            />
+            <img class="position-absolute top-0 start-0 z-n1" src="/assets/images/shapes/footer-three-bg-shape.webp"
+              alt="" aria-hidden="true" loading="lazy" decoding="async" />
           </div>
         </section>
-      </div>
+      </main>
     </div>
+  </div>
 
-    <!-- Jquery js -->
-    <script src="/assets/js/jquery-3.7.1.min.js"></script>
-    <!-- phosphor Js -->
-    <script src="/assets/js/phosphor-icon.js"></script>
-    <!-- Bootstrap Bundle Js -->
-    <script src="/assets/js/boostrap.bundle.min.js"></script>
-    <!-- aos -->
-    <script src="/assets/js/aos.js"></script>
-    <!-- magnific popup js -->
-    <script src="/assets/js/magnific-popup.min.js"></script>
-    <!-- marquee -->
-    <script src="/assets/js/jquery.marquee.min.js"></script>
-    <!-- counterup js -->
-    <script src="/assets/js/purecounter.js"></script>
-    <!-- swiper bundle js -->
-    <script src="/assets/js/swiper-bundle.min.js"></script>
+  <!-- Jquery js -->
+  <script defer src="/assets/js/jquery-3.7.1.min.js"></script>
+  <!-- phosphor Js -->
+  <script defer src="/assets/js/phosphor-icon.js"></script>
+  <!-- Bootstrap Bundle Js -->
+  <script defer src="/assets/js/boostrap.bundle.min.js"></script>
+  <!-- aos -->
+  <script defer src="/assets/js/aos.js"></script>
+  <!-- magnific popup js -->
+  <script defer src="/assets/js/magnific-popup.min.js"></script>
+  <!-- marquee -->
+  <script defer src="/assets/js/jquery.marquee.min.js"></script>
+  <!-- counterup js -->
+  <script defer src="/assets/js/purecounter.js"></script>
+  <!-- swiper bundle js -->
+  <script defer src="/assets/js/swiper-bundle.min.js"></script>
 
-    <!-- gsap js -->
-    <script src="/assets/js/gsap/gsap.js"></script>
-    <!-- Scroll plugin -->
-    <script src="/assets/js/gsap/gsap-scroll-to-plugin.js"></script>
-    <!-- Scroll smoother -->
-    <script src="/assets/js/gsap/gsap-scroll-smoother.js"></script>
-    <!-- Scroll Trigger -->
-    <script src="/assets/js/gsap/gsap-scroll-trigger.js"></script>
-    <!-- split text -->
-    <script src="/assets/js/gsap/gsap-split-text.js"></script>
-    <!-- chroma js -->
-    <script src="/assets/js/gsap/chroma.min.js"></script>
+  <!-- gsap js -->
+  <script defer src="/assets/js/gsap/gsap.js"></script>
+  <!-- Scroll plugin -->
+  <script defer src="/assets/js/gsap/gsap-scroll-to-plugin.js"></script>
+  <!-- Scroll smoother -->
+  <script defer src="/assets/js/gsap/gsap-scroll-smoother.js"></script>
+  <!-- Scroll Trigger -->
+  <script defer src="/assets/js/gsap/gsap-scroll-trigger.js"></script>
+  <!-- split text -->
+  <script defer src="/assets/js/gsap/gsap-split-text.js"></script>
+  <!-- chroma js -->
+  <script defer src="/assets/js/gsap/chroma.min.js"></script>
 
-    <!-- custom GSAP -->
-    <script src="/assets/js/slider-active.js"></script>
-    <!-- custom GSAP -->
-    <script src="/assets/js/custom-gsap.js"></script>
-    <!-- main js -->
-    <script src="/assets/js/main.js"></script>
-    <!-- cursor js -->
-    <script src="/assets/js/tw-cursor.js"></script>
-  </body>
+  <!-- custom GSAP -->
+  <script defer src="/assets/js/slider-active.js"></script>
+  <!-- custom GSAP -->
+  <script defer src="/assets/js/custom-gsap.js"></script>
+  <!-- main js -->
+  <script defer src="/assets/js/main.js"></script>
+  <!-- cursor js -->
+  <script defer src="/assets/js/tw-cursor.js"></script>
+
+  <!-- Honest Contact Form Validation & Mailto Handler -->
+  <script defer>
+    document.addEventListener("DOMContentLoaded", function () {
+      var form = document.getElementById("portfolio-contact-form");
+      if (!form) return;
+
+      var statusEl = document.getElementById("contact-form-status");
+      var submitBtn = document.getElementById("contact-submit-btn");
+      var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        var honeypot = form.querySelector('input[name="website"]').value;
+        if (honeypot) return;
+
+        var name = form.querySelector('input[name="name"]').value.trim();
+        var email = form.querySelector('input[name="email"]').value.trim();
+        var subject = form.querySelector('input[name="subject"]').value.trim();
+        var message = form
+          .querySelector('textarea[name="message"]')
+          .value.trim();
+
+        if (name.length < 2) {
+          statusEl.textContent = "Please enter your name (at least 2 characters).";
+          return;
+        }
+        if (!emailPattern.test(email)) {
+          statusEl.textContent = "Please enter a valid email address.";
+          return;
+        }
+        if (subject.length < 3) {
+          statusEl.textContent = "Please enter a subject (at least 3 characters).";
+          return;
+        }
+        if (message.length < 10) {
+          statusEl.textContent =
+            "Please enter a message (at least 10 characters).";
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Opening email client...";
+        statusEl.textContent =
+          "Opening your default email app addressed to rikashrikash04@gmail.com...";
+
+        var mailtoUrl =
+          "mailto:rikashrikash04@gmail.com?subject=" +
+          encodeURIComponent("[Portfolio] " + subject) +
+          "&body=" +
+          encodeURIComponent(
+            "Name: " + name + "\nEmail: " + email + "\n\n" + message,
+          );
+
+        window.location.href = mailtoUrl;
+
+        setTimeout(function () {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "submit message";
+          statusEl.textContent =
+            "Your email draft was prepared for rikashrikash04@gmail.com. If your mail app did not open, email rikashrikash04@gmail.com directly.";
+        }, 800);
+      });
+    });
+  </script>
+</body>
+
 </html>
-
