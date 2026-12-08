@@ -1170,7 +1170,7 @@
         <!-- ==================== Projects & Client Work Section ==================== -->
         <section id="work" class="portfolio-three-area py-120 position-relative z-1">
           <div class="portfolio-three-shape position-absolute top-0 z-n1">
-            <h3 class="portfolio-three-shape-title">works</h3>
+            <h3 class="portfolio-three-shape-title" style="white-space: nowrap; font-size: clamp(96px, 24vw, 600px)">works</h3>
           </div>
           <div class="container tw-container-1800-px">
             <div class="row">
@@ -2466,6 +2466,19 @@
     });
 
     document.addEventListener("DOMContentLoaded", function () {
+      // Refresh ScrollTrigger if #work height changes (e.g. lazy images loading on first visit)
+      var workSection = document.querySelector(".portfolio-three-area");
+      if (workSection && window.ResizeObserver) {
+        var rafId = null;
+        var ro = new ResizeObserver(function () {
+          if (rafId) cancelAnimationFrame(rafId);
+          rafId = requestAnimationFrame(function () {
+            if (window.ScrollTrigger) window.ScrollTrigger.refresh();
+          });
+        });
+        ro.observe(workSection);
+      }
+
       // Refresh ScrollTrigger when any project case study expands/collapses
       document.querySelectorAll("details.project-case-study").forEach(function (el) {
         el.addEventListener("toggle", function () {
